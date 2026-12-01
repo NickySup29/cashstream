@@ -167,7 +167,7 @@ export const tdsOnPaymentToNonResidentTaxabilityTest: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Tds on import of services is the row that causes the most argument, because the same label, \"services\", covers things that are royalty, things that are technical fees and things that are neither. Software, SaaS and ad-platform payments have their own guide, TDS on SaaS, Software and Ad Platform Payments to Foreign Companies."
+      "html": "Tds on import of services is the row that causes the most argument, because the same label, \"services\", covers things that are royalty, things that are technical fees and things that are neither. Software, SaaS and ad-platform payments have their own guide, <a href=\"https://cashstreamadvisors.com/insights/tds-on-saas-software-google-meta-ads-foreign-payments/\">TDS on SaaS, Software and Ad Platform Payments to Foreign Companies</a>."
     },
     {
       "type": "h2",
@@ -181,7 +181,7 @@ export const tdsOnPaymentToNonResidentTaxabilityTest: BlogPostContent = {
     {
       "type": "numberedSteps",
       "items": [
-        "<p>Deduct at the rate for the payment, or at the treaty rate if the papers are in order. Our guide to Section 195 TDS rates gives the rates.</p>",
+        "<p>Deduct at the rate for the payment, or at the treaty rate if the papers are in order. Our <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">guide to Section 195 TDS rates</a> gives the rates.</p>",
         "<p>Do not deduct, with a written working and a Chartered Accountant's view on file.</p>",
         "<p>Apply for a lower or nil order. The payer applies in Form 129 under Section 395(2), which corresponds to the Section 195(2) application and the earlier Form 15E. The vendor applies for a lower rate in Form 128 under Section 395(1). Apply before the payment is remitted.</p>"
       ]
@@ -291,6 +291,26 @@ export const tdsOnPaymentToNonResidentTaxabilityTest: BlogPostContent = {
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Withholding Tax in India: What It Is and Who Deducts It on Foreign Payments",
+          "href": "/insights/withholding-tax-india-foreign-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "TDS on SaaS, Software and Ad Platform Payments to Foreign Companies",
+          "href": "/insights/tds-on-saas-software-google-meta-ads-foreign-payments/"
         },
         {
           "label": "INSIGHTS",

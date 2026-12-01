@@ -111,7 +111,7 @@ export const form15ca15cbForm145146Explained: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "The person responsible for paying a non-resident who is not a company, or a foreign company, files Form 145 online before remitting. The form is filed per remittance, so a business paying several foreign vendors files several. For an Indian business, that means every foreign vendor payment that meets the conditions. For an NRI or foreigner moving money out of India, the filing comes before the bank releases the money. Whether tax applies at all is a separate question, which our taxability test for payments to non-residents answers."
+      "html": "The person responsible for paying a non-resident who is not a company, or a foreign company, files Form 145 online before remitting. The form is filed per remittance, so a business paying several foreign vendors files several. For an Indian business, that means every foreign vendor payment that meets the conditions. For an NRI or foreigner moving money out of India, the filing comes before the bank releases the money. Whether tax applies at all is a separate question, which our <a href=\"https://cashstreamadvisors.com/insights/tds-on-payment-to-non-resident-taxability-test/\">taxability test for payments to non-residents</a> answers."
     },
     {
       "type": "h2",
@@ -217,7 +217,7 @@ export const form15ca15cbForm145146Explained: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Verify the form with a digital signature certificate or an electronic verification code. A digital signature is mandatory for a TAN holder. Give a copy to the bank before remitting. The form cannot be edited. It can be withdrawn within 7 days, and withdrawing Part C also withdraws the linked Form 146. The accountant's certificate carries a UDIN. The bank then reports the remittance to the department in Form 147, within 15 days of the end of the quarter. Our step-by-step guide, How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample, takes you through the portal."
+      "html": "Verify the form with a digital signature certificate or an electronic verification code. A digital signature is mandatory for a TAN holder. Give a copy to the bank before remitting. The form cannot be edited. It can be withdrawn within 7 days, and withdrawing Part C also withdraws the linked Form 146. The accountant's certificate carries a UDIN. The bank then reports the remittance to the department in Form 147, within 15 days of the end of the quarter. Our step-by-step guide, <a href=\"https://cashstreamadvisors.com/insights/how-to-file-form-15ca-form-145-online/\">How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample</a>, takes you through the portal."
     },
     {
       "type": "h2",
@@ -304,6 +304,26 @@ export const form15ca15cbForm145146Explained: BlogPostContent = {
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Is TDS Applicable on Payment to a Non-Resident? A Step-by-Step Taxability Test",
+          "href": "/insights/tds-on-payment-to-non-resident-taxability-test/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample",
+          "href": "/insights/how-to-file-form-15ca-form-145-online/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
         },
         {
           "label": "INSIGHTS",

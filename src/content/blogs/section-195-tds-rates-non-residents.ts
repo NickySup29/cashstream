@@ -128,7 +128,7 @@ export const section195TdsRatesNonResidents: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Do not default to the table. First ask whether the payment is taxable in India at all. A foreign design agency that works wholly abroad, or a seller of goods with no presence here, may owe no Indian tax, and then the rate is zero. Our taxability test for payments to non-residents walks through that question."
+      "html": "Do not default to the table. First ask whether the payment is taxable in India at all. A foreign design agency that works wholly abroad, or a seller of goods with no presence here, may owe no Indian tax, and then the rate is zero. Our <a href=\"https://cashstreamadvisors.com/insights/tds-on-payment-to-non-resident-taxability-test/\">taxability test for payments to non-residents</a> walks through that question."
     },
     {
       "type": "h2",
@@ -325,6 +325,36 @@ export const section195TdsRatesNonResidents: BlogPostContent = {
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Withholding Tax in India: What It Is and Who Deducts It on Foreign Payments",
+          "href": "/insights/withholding-tax-india-foreign-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Is TDS Applicable on Payment to a Non-Resident? A Step-by-Step Taxability Test",
+          "href": "/insights/tds-on-payment-to-non-resident-taxability-test/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "TDS on Interest on Foreign Loans: ECB and Parent Company Loans",
+          "href": "/insights/tds-interest-foreign-loans-ecb-parent-company-loans/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Dividend to a Foreign Parent or Shareholder: TDS and Treaty Rate",
+          "href": "/insights/dividend-foreign-parent-shareholder-tds-treaty-rate/"
         },
         {
           "label": "INSIGHTS",

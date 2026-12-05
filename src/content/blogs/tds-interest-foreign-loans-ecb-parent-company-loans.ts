@@ -141,7 +141,7 @@ export const tdsInterestForeignLoansEcbParentCompanyLoans: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Approval and, in some cases, a rate ceiling are conditions of the concession. If they are not met, the concession can be lost. So a new loan does not get 5 percent just because it is a foreign-currency loan. That is the real answer on the 194lc tds rate for anything signed today. The 194LC TDS rate of 5 percent is a rate for older borrowings. For the Act rates by payment type, see Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents."
+      "html": "Approval and, in some cases, a rate ceiling are conditions of the concession. If they are not met, the concession can be lost. So a new loan does not get 5 percent just because it is a foreign-currency loan. That is the real answer on the 194lc tds rate for anything signed today. The 194LC TDS rate of 5 percent is a rate for older borrowings. For the Act rates by payment type, see <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents</a>."
     },
     {
       "type": "h2",
@@ -241,7 +241,7 @@ export const tdsInterestForeignLoansEcbParentCompanyLoans: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "The filings are explained in Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When, How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample and Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents."
+      "html": "The filings are explained in <a href=\"https://cashstreamadvisors.com/insights/form-15ca-15cb-form-145-146-explained/\">Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When</a>, <a href=\"https://cashstreamadvisors.com/insights/how-to-file-form-15ca-form-145-online/\">How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample</a> and <a href=\"https://cashstreamadvisors.com/insights/form-27q-form-144-tds-return-non-resident-payments/\">Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents</a>."
     },
     {
       "type": "h2",
@@ -330,6 +330,31 @@ export const tdsInterestForeignLoansEcbParentCompanyLoans: BlogPostContent = {
           "label": "SERVICE",
           "title": "FEMA Advisory",
           "href": "/fema-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample",
+          "href": "/insights/how-to-file-form-15ca-form-145-online/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Dividend to a Foreign Parent or Shareholder: TDS and Treaty Rate",
+          "href": "/insights/dividend-foreign-parent-shareholder-tds-treaty-rate/"
         },
         {
           "label": "INSIGHTS",

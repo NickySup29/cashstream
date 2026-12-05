@@ -8,14 +8,25 @@
 // pillar needs its own crawlable URL; this keeps the "genuinely working,
 // state-driven" requirement while also satisfying the SEO routing
 // requirement in the task brief.
-import { useMemo, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Search, Calendar, Clock, ArrowRight, Landmark, Gavel, CircleDollarSign, Building2, ClipboardCheck, BadgeCheck, LayoutGrid } from 'lucide-react';
 import { insightsPillars, type InsightsPillar } from '../../content/insightsPillars';
 import { getNonEmptyPillars, getPillarTaggedPosts, getPostsByPillar } from '../../content/blogs';
 import { getReadingMinutes, formatPostDate, HeroIcon } from '../../content/blogs/render-utils';
 import type { BlogPostContent } from '../../content/blogs/types';
+
+const CARDS_PER_PAGE = 12;
+
+// The service chip's URL-safe id: the last segment of its service href
+// (e.g. '/international-taxation/lower-deduction-certificate/' ->
+// 'lower-deduction-certificate'), so the ?service= query value matches the
+// shape of the site's own routes rather than a re-slugified title.
+function serviceSlugFromHref(href: string): string {
+  const segments = href.split('/').filter(Boolean);
+  return segments[segments.length - 1] ?? '';
+}
 
 const revealProps = {
   initial: { opacity: 0, y: 24 },
@@ -44,13 +55,55 @@ function sortNewestFirst(posts: BlogPostContent[]): BlogPostContent[] {
 export default function InsightsBrowse({ activePillar }: { activePillar?: InsightsPillar }) {
   const nonEmptyPillarSlugs = useMemo(() => new Set(getNonEmptyPillars().map((p) => p.slug)), []);
   const [query, setQuery] = useState('');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const [showAll, setShowAll] = useState(false);
 
   const basePosts = activePillar ? getPostsByPillar(activePillar.slug) : getPillarTaggedPosts();
-  const posts = sortNewestFirst(basePosts).filter((post) => {
+
+  // Service chips: only services with at least one article in this pillar,
+  // each carrying the article count and the URL-safe slug used in
+  // ?service=. Counts are based on the pillar's full article set, not the
+  // text search, so they stay stable while someone types.
+  const serviceChips = useMemo(() => {
+    if (!activePillar) return [];
+    return activePillar.services
+      .map((svc) => ({
+        ...svc,
+        slug: serviceSlugFromHref(svc.href),
+        count: basePosts.filter((post) => post.service === svc.title).length,
+      }))
+      .filter((svc) => svc.count > 0);
+  }, [activePillar, basePosts]);
+
+  const selectedServiceSlug = activePillar ? searchParams.get('service') : null;
+  const selectedService = serviceChips.find((svc) => svc.slug === selectedServiceSlug) ?? null;
+
+  const serviceFilteredPosts = selectedService
+    ? basePosts.filter((post) => post.service === selectedService.title)
+    : basePosts;
+
+  const posts = sortNewestFirst(serviceFilteredPosts).filter((post) => {
     if (!query.trim()) return true;
     const haystack = `${post.title} ${post.metaDescription}`.toLowerCase();
     return haystack.includes(query.trim().toLowerCase());
   });
+
+  // A new service filter or search term starts back at page one.
+  useEffect(() => {
+    setShowAll(false);
+  }, [selectedServiceSlug, query]);
+
+  function handleChipClick(slug: string | null) {
+    const next = new URLSearchParams(searchParams);
+    if (slug === null || slug === selectedServiceSlug) {
+      next.delete('service');
+    } else {
+      next.set('service', slug);
+    }
+    setSearchParams(next, { replace: true });
+  }
+
+  const visibleCount = showAll ? posts.length : Math.min(CARDS_PER_PAGE, posts.length);
 
   return (
     <>
@@ -162,23 +215,49 @@ export default function InsightsBrowse({ activePillar }: { activePillar?: Insigh
                 : 'Every article across the six pillars, newest first. Choose a pillar on the left to narrow it down.'}
             </p>
 
-            {activePillar && activePillar.services.length > 0 && (
-              <div className="mt-6">
+            {activePillar && serviceChips.length > 0 && (
+              <div className="sticky top-20 z-30 bg-surface-container-lowest mt-6 py-3 -mx-6 md:-mx-10 px-6 md:px-10 border-y border-outline-variant/10">
                 <div className="font-label text-xs uppercase tracking-widest text-secondary font-bold mb-3">
                   Services in this pillar
                 </div>
-                <div className="flex flex-wrap gap-2">
-                  {activePillar.services.map((svc) => (
-                    <Link
-                      key={svc.href}
-                      to={svc.href}
-                      className="inline-flex items-center min-h-11 px-4 rounded-[999px] bg-primary/10 text-primary font-nav font-semibold text-sm hover:bg-primary/15 transition-colors"
-                    >
-                      {svc.title}
-                    </Link>
-                  ))}
+                <div className="flex gap-2 overflow-x-auto pb-1 -mb-1">
+                  <button
+                    type="button"
+                    aria-pressed={!selectedService}
+                    onClick={() => handleChipClick(null)}
+                    className={`inline-flex items-center shrink-0 min-h-11 px-4 rounded-[999px] font-nav font-semibold text-sm transition-colors ${
+                      !selectedService ? 'bg-primary text-on-primary' : 'bg-primary/10 text-primary hover:bg-primary/15'
+                    }`}
+                  >
+                    All ({basePosts.length})
+                  </button>
+                  {serviceChips.map((svc) => {
+                    const isActive = selectedService?.slug === svc.slug;
+                    return (
+                      <button
+                        key={svc.href}
+                        type="button"
+                        aria-pressed={isActive}
+                        onClick={() => handleChipClick(svc.slug)}
+                        className={`inline-flex items-center shrink-0 min-h-11 px-4 rounded-[999px] font-nav font-semibold text-sm transition-colors ${
+                          isActive ? 'bg-primary text-on-primary' : 'bg-primary/10 text-primary hover:bg-primary/15'
+                        }`}
+                      >
+                        {svc.title} ({svc.count})
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
+            )}
+
+            {selectedService && (
+              <p className="mt-6 font-label text-sm text-secondary">
+                Showing {posts.length} {posts.length === 1 ? 'article' : 'articles'} on {selectedService.title}.{' '}
+                <Link to={selectedService.href} className="text-primary font-semibold underline hover:no-underline">
+                  View the service page
+                </Link>
+              </p>
             )}
 
             <div className="h-px bg-outline-variant/20 my-8" />
@@ -198,10 +277,16 @@ export default function InsightsBrowse({ activePillar }: { activePillar?: Insigh
               <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
                 {posts.map((post, index) => {
                   const pillarForPost = insightsPillars.find((p) => p.slug === post.pillar);
+                  // Cards past the current page stay in the markup (so
+                  // every article link is in the prerendered HTML for
+                  // crawlers) and are only hidden visually.
+                  const isBeyondPage = index >= visibleCount;
                   return (
                     <article
                       key={post.slug}
-                      className="group rounded-2xl border border-outline-variant/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 bg-surface-container-lowest overflow-hidden flex flex-col"
+                      className={`group rounded-2xl border border-outline-variant/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300 bg-surface-container-lowest overflow-hidden flex flex-col ${
+                        isBeyondPage ? 'hidden' : ''
+                      }`}
                     >
                       <Link to={`/insights/${post.slug}/`} className="flex flex-col h-full">
                         <div className="aspect-[16/10] overflow-hidden relative bg-primary/10 flex items-center justify-center">
@@ -248,6 +333,18 @@ export default function InsightsBrowse({ activePillar }: { activePillar?: Insigh
                     </article>
                   );
                 })}
+              </div>
+            )}
+
+            {!showAll && posts.length > CARDS_PER_PAGE && (
+              <div className="mt-10 flex justify-center">
+                <button
+                  type="button"
+                  onClick={() => setShowAll(true)}
+                  className="inline-flex items-center gap-2 min-h-11 px-6 rounded-[999px] bg-primary/10 text-primary font-nav font-bold text-sm hover:bg-primary/15 transition-colors"
+                >
+                  Show more ({posts.length - CARDS_PER_PAGE} more)
+                </button>
               </div>
             )}
           </motion.div>

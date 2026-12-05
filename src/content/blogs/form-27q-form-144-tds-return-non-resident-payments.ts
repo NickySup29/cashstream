@@ -101,7 +101,7 @@ export const form27qForm144TdsReturnNonResidentPayments: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Every person who deducts tax on a non-salary payment to a non-resident. It is the deductor who files, not the NRI or the foreign company, which is the answer to the common question about form 27q for nri payees. The return lists each payee in the quarter, the payment, the tax deducted, the rate used (under the Act or under the treaty), the section and the challan that deposited the tax. If the rate is lower than the Act rate, or there is no deduction, the return gives the reason. Whether tax applies at all is a separate question, which our taxability test for payments to non-residents answers."
+      "html": "Every person who deducts tax on a non-salary payment to a non-resident. It is the deductor who files, not the NRI or the foreign company, which is the answer to the common question about form 27q for nri payees. The return lists each payee in the quarter, the payment, the tax deducted, the rate used (under the Act or under the treaty), the section and the challan that deposited the tax. If the rate is lower than the Act rate, or there is no deduction, the return gives the reason. Whether tax applies at all is a separate question, which our <a href=\"https://cashstreamadvisors.com/insights/tds-on-payment-to-non-resident-taxability-test/\">taxability test for payments to non-residents</a> answers."
     },
     {
       "type": "h2",
@@ -178,7 +178,7 @@ export const form27qForm144TdsReturnNonResidentPayments: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Form 145 is cross-verified with Form 144, Form 146 and Form 147, so what you declare before remitting should match what you report in the return. Where the return shows a treaty rate, the payer should hold the foreign party's tax residency certificate and Form 41 on file. Our guides to Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When, <a href=\"https://cashstreamadvisors.com/insights/tax-residency-certificate-dtaa-india/\">Tax Residency Certificate (TRC) for DTAA: Who Issues It and What India Needs</a> and <a href=\"https://cashstreamadvisors.com/insights/form-10f-form-41-dtaa/\">Form 10F (Now Form 41): When You Need It and How to File It Online</a> set out those papers."
+      "html": "Form 145 is cross-verified with Form 144, Form 146 and Form 147, so what you declare before remitting should match what you report in the return. Where the return shows a treaty rate, the payer should hold the foreign party's tax residency certificate and Form 41 on file. Our guides to <a href=\"https://cashstreamadvisors.com/insights/form-15ca-15cb-form-145-146-explained/\">Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When</a>, <a href=\"https://cashstreamadvisors.com/insights/tax-residency-certificate-dtaa-india/\">Tax Residency Certificate (TRC) for DTAA: Who Issues It and What India Needs</a> and <a href=\"https://cashstreamadvisors.com/insights/form-10f-form-41-dtaa/\">Form 10F (Now Form 41): When You Need It and How to File It Online</a> set out those papers."
     },
     {
       "type": "h2",
@@ -294,6 +294,26 @@ export const form27qForm144TdsReturnNonResidentPayments: BlogPostContent = {
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample",
+          "href": "/insights/how-to-file-form-15ca-form-145-online/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Is TDS Applicable on Payment to a Non-Resident? A Step-by-Step Taxability Test",
+          "href": "/insights/tds-on-payment-to-non-resident-taxability-test/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
         },
         {
           "label": "INSIGHTS",

@@ -43,7 +43,7 @@ export const dividendForeignParentShareholderTdsTreatyRate: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "An Indian company must deduct tax when it pays a dividend to a foreign parent. The default is the Act rate of 20 percent plus surcharge and cess. A lower treaty rate applies only if the parent gives its tax residency certificate and Form 41 before payment, meets the stake condition in the treaty, and is the beneficial owner. For the rates by payment type, see Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents."
+      "html": "An Indian company must deduct tax when it pays a dividend to a foreign parent. The default is the Act rate of 20 percent plus surcharge and cess. A lower treaty rate applies only if the parent gives its tax residency certificate and Form 41 before payment, meets the stake condition in the treaty, and is the beneficial owner. For the rates by payment type, see <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents</a>."
     },
     {
       "type": "h2",
@@ -209,7 +209,7 @@ export const dividendForeignParentShareholderTdsTreatyRate: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "The forms are covered in Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When, How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample and Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents."
+      "html": "The forms are covered in <a href=\"https://cashstreamadvisors.com/insights/form-15ca-15cb-form-145-146-explained/\">Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When</a>, <a href=\"https://cashstreamadvisors.com/insights/how-to-file-form-15ca-form-145-online/\">How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample</a> and <a href=\"https://cashstreamadvisors.com/insights/form-27q-form-144-tds-return-non-resident-payments/\">Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents</a>."
     },
     {
       "type": "paragraph",
@@ -320,6 +320,26 @@ export const dividendForeignParentShareholderTdsTreatyRate: BlogPostContent = {
           "label": "SERVICE",
           "title": "FEMA Advisory",
           "href": "/fema-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "How to File Form 15CA (Now Form 145) Online: Steps and a Filled Sample",
+          "href": "/insights/how-to-file-form-15ca-form-145-online/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
         },
         {
           "label": "INSIGHTS",

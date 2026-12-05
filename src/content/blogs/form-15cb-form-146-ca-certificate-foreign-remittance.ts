@@ -281,7 +281,7 @@ export const form15cbForm146CaCertificateForeignRemittance: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Under Section 463 of the Income-tax Act 2025, an accountant who gives incorrect information in a certificate is liable to a penalty of Rs 10,000 for each certificate. The payer's own cost is larger. If the certificate said \"not taxable\" and the department disagrees, the payer faces a short deduction, interest, and a disallowed expense. Incorrect information in Form 145 itself can attract a penalty of up to Rs 1 lakh under Section 462. A bank can also refuse a remittance on a weak certificate. The payer's side is covered in Missed TDS on a Foreign Payment: Consequences and How to Regularise."
+      "html": "Under Section 463 of the Income-tax Act 2025, an accountant who gives incorrect information in a certificate is liable to a penalty of Rs 10,000 for each certificate. The payer's own cost is larger. If the certificate said \"not taxable\" and the department disagrees, the payer faces a short deduction, interest, and a disallowed expense. Incorrect information in Form 145 itself can attract a penalty of up to Rs 1 lakh under Section 462. A bank can also refuse a remittance on a weak certificate. The payer's side is covered in <a href=\"https://cashstreamadvisors.com/insights/missed-tds-foreign-payment-consequences-regularise/\">Missed TDS on a Foreign Payment: Consequences and How to Regularise</a>."
     },
     {
       "type": "h2",
@@ -397,6 +397,11 @@ export const form15cbForm146CaCertificateForeignRemittance: BlogPostContent = {
           "label": "INSIGHTS",
           "title": "TDS on SaaS, Software and Ad Platform Payments to Foreign Companies",
           "href": "/insights/tds-on-saas-software-google-meta-ads-foreign-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Missed TDS on a Foreign Payment: Consequences and How to Regularise",
+          "href": "/insights/missed-tds-foreign-payment-consequences-regularise/"
         },
         {
           "label": "INSIGHTS",

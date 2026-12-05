@@ -93,7 +93,7 @@ export const groupRechargesForeignParentManagementFeeEsopTds: BlogPostContent = 
     },
     {
       "type": "paragraph",
-      "html": "The first group is the narrowest. If the parent performs the work itself, such as staff cost, the recharge is a service payment even when no profit is added. On 18 June 2026 the Delhi High Court held in CIT (International Taxation) v Ernst &amp; Young U.S. LLP that cost-to-cost reimbursements for seconded staff were taxable as fees for included services under the India-US treaty, and the Supreme Court issued notice on the appeal on 26 October 2026. Reported summaries say the Court held that describing a payment as a reimbursement, or charging it without a markup, does not change its character. So \"cost-to-cost\" alone is not a safe label, and tds on reimbursement to foreign parent cannot be answered from the invoice description. The staff-cost case is covered in TDS on Secondment of Employees from a Foreign Group Company."
+      "html": "The first group is the narrowest. If the parent performs the work itself, such as staff cost, the recharge is a service payment even when no profit is added. On 18 June 2026 the Delhi High Court held in CIT (International Taxation) v Ernst &amp; Young U.S. LLP that cost-to-cost reimbursements for seconded staff were taxable as fees for included services under the India-US treaty, and the Supreme Court issued notice on the appeal on 26 October 2026. Reported summaries say the Court held that describing a payment as a reimbursement, or charging it without a markup, does not change its character. So \"cost-to-cost\" alone is not a safe label, and tds on reimbursement to foreign parent cannot be answered from the invoice description. The staff-cost case is covered in <a href=\"https://cashstreamadvisors.com/insights/tds-secondment-employees-foreign-group-company/\">TDS on Secondment of Employees from a Foreign Group Company</a>."
     },
     {
       "type": "paragraph",
@@ -194,7 +194,7 @@ export const groupRechargesForeignParentManagementFeeEsopTds: BlogPostContent = 
     },
     {
       "type": "paragraph",
-      "html": "If recharges have gone out for several quarters with no deduction, do not wait for a notice. First sort each recharge into the three groups above. For the pass-through and ESOP groups, write down why no tax was due and keep the documents. For a service fee or markup, work out the tax, the interest and the disallowance risk. Then choose between paying with interest and applying to the Assessing Officer for the correct rate before the next remittance. Both routes are covered on their own pages: <a href=\"https://cashstreamadvisors.com/insights/missed-tds-foreign-payment-consequences-regularise/\">Missed TDS on a Foreign Payment: Consequences and How to Regularise</a> and Section 195(2) Application: How to Get a Nil or Lower TDS Order."
+      "html": "If recharges have gone out for several quarters with no deduction, do not wait for a notice. First sort each recharge into the three groups above. For the pass-through and ESOP groups, write down why no tax was due and keep the documents. For a service fee or markup, work out the tax, the interest and the disallowance risk. Then choose between paying with interest and applying to the Assessing Officer for the correct rate before the next remittance. Both routes are covered on their own pages: <a href=\"https://cashstreamadvisors.com/insights/missed-tds-foreign-payment-consequences-regularise/\">Missed TDS on a Foreign Payment: Consequences and How to Regularise</a> and <a href=\"https://cashstreamadvisors.com/insights/section-195-2-application-nil-lower-tds-order/\">Section 195(2) Application: How to Get a Nil or Lower TDS Order</a>."
     },
     {
       "type": "h2",
@@ -300,6 +300,16 @@ export const groupRechargesForeignParentManagementFeeEsopTds: BlogPostContent = 
           "label": "INSIGHTS",
           "title": "Missed TDS on a Foreign Payment: Consequences and How to Regularise",
           "href": "/insights/missed-tds-foreign-payment-consequences-regularise/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "TDS on Secondment of Employees from a Foreign Group Company",
+          "href": "/insights/tds-secondment-employees-foreign-group-company/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195(2) Application: How to Get a Nil or Lower TDS Order",
+          "href": "/insights/section-195-2-application-nil-lower-tds-order/"
         },
         {
           "label": "INSIGHTS",

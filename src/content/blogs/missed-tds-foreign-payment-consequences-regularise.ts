@@ -236,7 +236,7 @@ export const missedTdsForeignPaymentConsequencesRegularise: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "Missed deductions also show up on group payments. See Group Recharges to a Foreign Parent: Management Fees, Reimbursements and ESOP Recharge and TDS on Secondment of Employees from a Foreign Group Company. If you are unsure about the rate before the next payment, see Section 195(2) Application: How to Get a Nil or Lower TDS Order."
+      "html": "Missed deductions also show up on group payments. See <a href=\"https://cashstreamadvisors.com/insights/group-recharges-foreign-parent-management-fee-esop-tds/\">Group Recharges to a Foreign Parent: Management Fees, Reimbursements and ESOP Recharge</a> and <a href=\"https://cashstreamadvisors.com/insights/tds-secondment-employees-foreign-group-company/\">TDS on Secondment of Employees from a Foreign Group Company</a>. If you are unsure about the rate before the next payment, see <a href=\"https://cashstreamadvisors.com/insights/section-195-2-application-nil-lower-tds-order/\">Section 195(2) Application: How to Get a Nil or Lower TDS Order</a>."
     },
     {
       "type": "h2",
@@ -331,6 +331,21 @@ export const missedTdsForeignPaymentConsequencesRegularise: BlogPostContent = {
           "label": "INSIGHTS",
           "title": "Foreign Vendor Without a TRC or PAN: What the Payer Can Do",
           "href": "/insights/foreign-vendor-without-trc-or-pan-tds/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Group Recharges to a Foreign Parent: Management Fees, Reimbursements and ESOP Recharge",
+          "href": "/insights/group-recharges-foreign-parent-management-fee-esop-tds/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "TDS on Secondment of Employees from a Foreign Group Company",
+          "href": "/insights/tds-secondment-employees-foreign-group-company/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195(2) Application: How to Get a Nil or Lower TDS Order",
+          "href": "/insights/section-195-2-application-nil-lower-tds-order/"
         }
       ]
     },

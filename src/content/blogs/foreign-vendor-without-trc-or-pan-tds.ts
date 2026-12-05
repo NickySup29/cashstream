@@ -192,7 +192,7 @@ export const foreignVendorWithoutTrcOrPanTds: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "The two questions are separate. Rule 217 only decides whether the higher rate applies. The treaty rate needs the residence certificate and Form 41. Without them, the choices are the Act rate or an application for a lower or nil order. See Section 195(2) Application: How to Get a Nil or Lower TDS Order and <a href=\"https://cashstreamadvisors.com/insights/tds-payments-foreign-companies-lower-deduction-certificate/\">TDS on Payments to Foreign Companies: When a Lower Deduction Certificate Applies</a>."
+      "html": "The two questions are separate. Rule 217 only decides whether the higher rate applies. The treaty rate needs the residence certificate and Form 41. Without them, the choices are the Act rate or an application for a lower or nil order. See <a href=\"https://cashstreamadvisors.com/insights/section-195-2-application-nil-lower-tds-order/\">Section 195(2) Application: How to Get a Nil or Lower TDS Order</a> and <a href=\"https://cashstreamadvisors.com/insights/tds-payments-foreign-companies-lower-deduction-certificate/\">TDS on Payments to Foreign Companies: When a Lower Deduction Certificate Applies</a>."
     },
     {
       "type": "paragraph",
@@ -225,7 +225,7 @@ export const foreignVendorWithoutTrcOrPanTds: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "If tax was deducted short, the consequences are in Missed TDS on a Foreign Payment: Consequences and How to Regularise."
+      "html": "If tax was deducted short, the consequences are in <a href=\"https://cashstreamadvisors.com/insights/missed-tds-foreign-payment-consequences-regularise/\">Missed TDS on a Foreign Payment: Consequences and How to Regularise</a>."
     },
     {
       "type": "h2",
@@ -310,6 +310,16 @@ export const foreignVendorWithoutTrcOrPanTds: BlogPostContent = {
           "label": "INSIGHTS",
           "title": "Dividend to a Foreign Parent or Shareholder: TDS and Treaty Rate",
           "href": "/insights/dividend-foreign-parent-shareholder-tds-treaty-rate/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195(2) Application: How to Get a Nil or Lower TDS Order",
+          "href": "/insights/section-195-2-application-nil-lower-tds-order/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Missed TDS on a Foreign Payment: Consequences and How to Regularise",
+          "href": "/insights/missed-tds-foreign-payment-consequences-regularise/"
         },
         {
           "label": "INSIGHTS",

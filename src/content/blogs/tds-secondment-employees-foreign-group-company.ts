@@ -170,7 +170,7 @@ export const tdsSecondmentEmployeesForeignGroupCompany: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "The third has to be a considered position, not a habit. The Form 129 route is explained in Section 195(2) Application: How to Get a Nil or Lower TDS Order, and the rates and treaty papers in <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents</a> and <a href=\"https://cashstreamadvisors.com/insights/india-dtaa-rates-countries/\">India DTAA Rates and Countries: Dividend, Interest, Royalty and Fees</a>. Our approach is to start with the first two."
+      "html": "The third has to be a considered position, not a habit. The Form 129 route is explained in <a href=\"https://cashstreamadvisors.com/insights/section-195-2-application-nil-lower-tds-order/\">Section 195(2) Application: How to Get a Nil or Lower TDS Order</a>, and the rates and treaty papers in <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents</a> and <a href=\"https://cashstreamadvisors.com/insights/india-dtaa-rates-countries/\">India DTAA Rates and Countries: Dividend, Interest, Royalty and Fees</a>. Our approach is to start with the first two."
     },
     {
       "type": "h2",
@@ -304,6 +304,11 @@ export const tdsSecondmentEmployeesForeignGroupCompany: BlogPostContent = {
           "label": "INSIGHTS",
           "title": "Group Recharges to a Foreign Parent: Management Fees, Reimbursements and ESOP Recharge",
           "href": "/insights/group-recharges-foreign-parent-management-fee-esop-tds/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195(2) Application: How to Get a Nil or Lower TDS Order",
+          "href": "/insights/section-195-2-application-nil-lower-tds-order/"
         },
         {
           "label": "INSIGHTS",

@@ -102,7 +102,7 @@ export const tdsPaymentsForeignFreelancersConsultantsCommissionAgents: BlogPostC
     },
     {
       "type": "paragraph",
-      "html": "Hypothetical illustration, not a client matter. An Indian company agrees to pay a foreign consultant 10,00,000 rupees net of Indian tax. If the fee is taxable at an effective rate of 20.8 percent, the gross amount is 10,00,000 divided by 0.792, about 12,62,626 rupees. The tax to deposit is about 2,62,626 rupees. The rate depends on the payee's status and income band, and Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents sets out the bands."
+      "html": "Hypothetical illustration, not a client matter. An Indian company agrees to pay a foreign consultant 10,00,000 rupees net of Indian tax. If the fee is taxable at an effective rate of 20.8 percent, the gross amount is 10,00,000 divided by 0.792, about 12,62,626 rupees. The tax to deposit is about 2,62,626 rupees. The rate depends on the payee's status and income band, and <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents</a> sets out the bands."
     },
     {
       "type": "h2",
@@ -124,7 +124,7 @@ export const tdsPaymentsForeignFreelancersConsultantsCommissionAgents: BlogPostC
     },
     {
       "type": "paragraph",
-      "html": "Yes, but not alone. Work done wholly abroad, by a person with no presence in India, is usually the strongest case for no tax. A fee for technical services can still be treated as arising in India when the payer is an Indian resident, even if the work is done abroad, and then the treaty and its make-available test decide. Work done in India, or by a person who spends time here, raises the risk. So keep a simple record for every payment: who did the work, where, for how many days, and what was delivered. Our taxability test for payments to non-residents puts the same idea into five steps."
+      "html": "Yes, but not alone. Work done wholly abroad, by a person with no presence in India, is usually the strongest case for no tax. A fee for technical services can still be treated as arising in India when the payer is an Indian resident, even if the work is done abroad, and then the treaty and its make-available test decide. Work done in India, or by a person who spends time here, raises the risk. So keep a simple record for every payment: who did the work, where, for how many days, and what was delivered. Our <a href=\"https://cashstreamadvisors.com/insights/tds-on-payment-to-non-resident-taxability-test/\">taxability test for payments to non-residents</a> puts the same idea into five steps."
     },
     {
       "type": "h2",
@@ -152,7 +152,7 @@ export const tdsPaymentsForeignFreelancersConsultantsCommissionAgents: BlogPostC
     },
     {
       "type": "paragraph",
-      "html": "Deduct at the Act or treaty rate, deposit, report in Form 144, issue the certificate, and file Form 145 before remitting, with Form 146 where needed. The rate guide is above, and the filings are covered in Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When and Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents. If the freelancer is in the software or SaaS business, see TDS on SaaS, Software and Ad Platform Payments to Foreign Companies."
+      "html": "Deduct at the Act or treaty rate, deposit, report in Form 144, issue the certificate, and file Form 145 before remitting, with Form 146 where needed. The rate guide is above, and the filings are covered in <a href=\"https://cashstreamadvisors.com/insights/form-15ca-15cb-form-145-146-explained/\">Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When</a> and <a href=\"https://cashstreamadvisors.com/insights/form-27q-form-144-tds-return-non-resident-payments/\">Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents</a>. If the freelancer is in the software or SaaS business, see <a href=\"https://cashstreamadvisors.com/insights/tds-on-saas-software-google-meta-ads-foreign-payments/\">TDS on SaaS, Software and Ad Platform Payments to Foreign Companies</a>."
     },
     {
       "type": "h2",
@@ -244,6 +244,31 @@ export const tdsPaymentsForeignFreelancersConsultantsCommissionAgents: BlogPostC
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Is TDS Applicable on Payment to a Non-Resident? A Step-by-Step Taxability Test",
+          "href": "/insights/tds-on-payment-to-non-resident-taxability-test/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "TDS on SaaS, Software and Ad Platform Payments to Foreign Companies",
+          "href": "/insights/tds-on-saas-software-google-meta-ads-foreign-payments/"
         },
         {
           "label": "INSIGHTS",

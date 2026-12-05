@@ -119,7 +119,7 @@ export const howToFileForm15caForm145Online: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "The reasoning behind each Part is in Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When."
+      "html": "The reasoning behind each Part is in <a href=\"https://cashstreamadvisors.com/insights/form-15ca-15cb-form-145-146-explained/\">Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When</a>."
     },
     {
       "type": "h2",
@@ -361,6 +361,21 @@ export const howToFileForm15caForm145Online: BlogPostContent = {
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Is TDS Applicable on Payment to a Non-Resident? A Step-by-Step Taxability Test",
+          "href": "/insights/tds-on-payment-to-non-resident-taxability-test/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
         },
         {
           "label": "INSIGHTS",

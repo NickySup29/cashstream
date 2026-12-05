@@ -175,7 +175,7 @@ export const withholdingTaxIndiaForeignPayments: BlogPostContent = {
     },
     {
       "type": "paragraph",
-      "html": "If a treaty caps the rate at 10 percent, and the foreign company gives its tax residency certificate and Form 41 before the payment, the tax is 1,00,000 rupees and the company receives 9,00,000 rupees. A treaty rate is a cap, so surcharge and cess are not added to it. For a foreign company with higher income, a surcharge is added and the effective domestic rate is higher, which our guide to Section 195 TDS rates sets out band by band."
+      "html": "If a treaty caps the rate at 10 percent, and the foreign company gives its tax residency certificate and Form 41 before the payment, the tax is 1,00,000 rupees and the company receives 9,00,000 rupees. A treaty rate is a cap, so surcharge and cess are not added to it. For a foreign company with higher income, a surcharge is added and the effective domestic rate is higher, which our <a href=\"https://cashstreamadvisors.com/insights/section-195-tds-rates-non-residents/\">guide to Section 195 TDS rates</a> sets out band by band."
     },
     {
       "type": "h2",
@@ -298,6 +298,26 @@ export const withholdingTaxIndiaForeignPayments: BlogPostContent = {
           "label": "SERVICE",
           "title": "Withholding Tax Advisory",
           "href": "/international-taxation/withholding-tax-advisory/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Section 195 TDS Rates for FY 2026-27: Royalty, Fees, Interest and Other Payments to Non-Residents",
+          "href": "/insights/section-195-tds-rates-non-residents/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Is TDS Applicable on Payment to a Non-Resident? A Step-by-Step Taxability Test",
+          "href": "/insights/tds-on-payment-to-non-resident-taxability-test/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 15CA and 15CB (Now Form 145 and 146): Who Needs Them and When",
+          "href": "/insights/form-15ca-15cb-form-145-146-explained/"
+        },
+        {
+          "label": "INSIGHTS",
+          "title": "Form 27Q (Now Form 144): TDS Return for Payments to Non-Residents",
+          "href": "/insights/form-27q-form-144-tds-return-non-resident-payments/"
         },
         {
           "label": "INSIGHTS",

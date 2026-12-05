@@ -309,7 +309,7 @@ export const tdsOnSaasSoftwareGoogleMetaAdsForeignPayments: BlogPostContent = {
     },
     {
       "type": "sourceCite",
-      "html": "<p><strong>Official references</strong></p><ul><li><a href=\"https://www.incometaxindia.gov.in/w/section-393-6\" target=\"_blank\" rel=\"noopener noreferrer\">Engineering Analysis Centre of Excellence v CIT, Supreme Court, 2 March 2021, (2021) 432 ITR 471 (Supreme Court order of 2 March 2021 at api.sci.gov.in, case 38137/2011). Beeline Com LLC v ITO, W.P.(C) 1867/2026, Delhi High Court (add the order from delhihighcourt.nic.in once located). Section 393(2)</a></li><li><a href=\"https://www.incometaxindia.gov.in/w/equalisation-levy-1\" target=\"_blank\" rel=\"noopener noreferrer\">Equalisation levy page</a></li></ul>"
+      "html": "<p><strong>Official references</strong></p><ul><li><a href=\"https://www.incometaxindia.gov.in/w/section-393-6\" target=\"_blank\" rel=\"noopener noreferrer\">Income-tax Act 2025 Section 393(2)</a></li><li><a href=\"https://www.incometaxindia.gov.in/w/equalisation-levy-1\" target=\"_blank\" rel=\"noopener noreferrer\">Equalisation levy page</a></li><li>Engineering Analysis Centre of Excellence v CIT, Supreme Court, 2 March 2021, (2021) 432 ITR 471</li><li>Beeline Com LLC v ITO, W.P.(C) 1867/2026, Delhi High Court, February 2026</li></ul>"
     }
   ]
 };

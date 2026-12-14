@@ -971,6 +971,16 @@ export default function NriTaxRelocationAdvisory() {
               </div>
             ))}
           </div>
+          <p className="mt-6 text-[14.5px] text-secondary max-w-2xl">
+            Missed foreign assets or income from an earlier year? Our{' '}
+            <Link
+              to="/international-taxation/fast-ds-foreign-asset-disclosure/"
+              className="font-semibold text-tertiary underline-offset-4 hover:underline"
+            >
+              FAST-DS 2026 Foreign Asset Disclosure
+            </Link>{' '}
+            page covers the one-time window to declare it before 31 December 2026.
+          </p>
         </motion.div>
       </section>
 

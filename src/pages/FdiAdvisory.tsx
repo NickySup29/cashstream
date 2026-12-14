@@ -126,7 +126,7 @@ const documents = [
 ];
 
 const mistakes = [
-  { title: 'Missing the FC-GPR/FC-TRS Deadline', body: 'The most commonly missed deadline in FDI compliance, and the most commonly compounded violation as a result.' },
+  { title: 'What happens if the RBI filing is delayed?', body: 'The most commonly missed deadline in FDI compliance, and the most commonly compounded violation as a result.' },
   { title: 'Pricing Shares Incorrectly', body: 'Below fair value for a fresh issue, or above fair value for a transfer, both violate pricing guidelines regardless of intent.' },
   { title: 'Not Checking the Entry Route Upfront', body: 'Automatic versus government approval needs confirming before the round closes, not discovered mid-transaction.' },
   { title: 'Overlooking the Land-Border Rule', body: "Applies regardless of sector, and it's easy to miss if only the sector was checked." },
@@ -940,7 +940,14 @@ export default function FdiAdvisory() {
             <Link to="/international-taxation/foreign-company-tax-return/" className="text-primary font-semibold underline underline-offset-2">
               foreign company tax return in India
             </Link>{' '}
-            for the tax side.
+            for the tax side. An NRI investor with undeclared foreign assets of their own can also use the{' '}
+            <Link
+              to="/international-taxation/fast-ds-foreign-asset-disclosure/"
+              className="text-primary font-semibold underline underline-offset-2"
+            >
+              FAST-DS 2026 Foreign Asset Disclosure
+            </Link>{' '}
+            window before 31 December 2026.
           </p>
         </motion.div>
       </section>

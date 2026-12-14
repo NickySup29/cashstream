@@ -11,6 +11,7 @@ import DtaaAdvisory from './pages/DtaaAdvisory';
 import ForeignCompanyTdsRefund from './pages/ForeignCompanyTdsRefund';
 import ForeignCompanyTaxReturn from './pages/ForeignCompanyTaxReturn';
 import NriTaxRelocationAdvisory from './pages/NriTaxRelocationAdvisory';
+import FastDsForeignAssetDisclosure from './pages/FastDsForeignAssetDisclosure';
 import AssessmentScrutiny from './pages/AssessmentScrutiny';
 import TaxLitigation from './pages/TaxLitigation';
 import CitAAppeals from './pages/CitAAppeals';
@@ -100,6 +101,9 @@ export default function App() {
               <Route path="/international-taxation/foreign-company-tds-refund/" element={<ForeignCompanyTdsRefund />} />
               <Route path="/international-taxation/foreign-company-tax-return/" element={<ForeignCompanyTaxReturn />} />
               <Route path="/international-taxation/nri-tax-relocation-advisory/" element={<NriTaxRelocationAdvisory />} />
+              {/* Standalone page, not linked from Navbar, Footer, or the International Taxation hub's
+                  service grid; reached only via contextual body links on the NRI and FDI/Form FC pages. */}
+              <Route path="/international-taxation/fast-ds-foreign-asset-disclosure/" element={<FastDsForeignAssetDisclosure />} />
               <Route path="/tax-litigation/" element={<TaxLitigation />} />
               <Route path="/tax-litigation/income-tax-assessment-scrutiny/" element={<AssessmentScrutiny />} />
               <Route path="/tax-litigation/cit-a-appeals/" element={<CitAAppeals />} />

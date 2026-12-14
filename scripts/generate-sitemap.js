@@ -12,6 +12,7 @@ const staticRoutes = [
   '/international-taxation/foreign-company-tds-refund/',
   '/international-taxation/foreign-company-tax-return/',
   '/international-taxation/nri-tax-relocation-advisory/',
+  '/international-taxation/fast-ds-foreign-asset-disclosure/',
   '/tax-litigation/',
   '/tax-litigation/income-tax-assessment-scrutiny/',
   '/tax-litigation/cit-a-appeals/',

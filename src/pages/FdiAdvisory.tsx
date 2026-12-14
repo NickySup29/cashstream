@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { Mail, Plus, ArrowRight, CheckCircle2, ShieldAlert, TrendingUp, Building2, Rocket, Repeat, Clock } from 'lucide-react';
+import { Mail, Plus, ArrowRight, CheckCircle2, ShieldAlert, TrendingUp, Building2, Rocket, Repeat } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
@@ -112,10 +112,8 @@ const routeFork = [
 const processSteps = [
   { num: '01', title: 'Determine the Route', body: "Automatic or government approval, based on sector and the investor's country of origin." },
   { num: '02', title: 'Advise on Pricing', body: 'Fair valuation under an internationally accepted methodology, for unlisted companies specifically.', emphasis: true },
-  { num: '03', title: 'File FC-GPR or FC-TRS', body: 'Fresh allotment or share transfer, whichever applies, prepared and filed on the FIRMS portal.' },
-  { num: '04', title: 'Coordinate with the AD Bank', body: 'KYC, reporting, and any escrow or holding requirements the transaction calls for.' },
-  { num: '05', title: 'File Within the Timeline', body: 'Generally 30 days of allotment for FC-GPR, 60 days of transfer for FC-TRS.' },
-  { num: '06', title: 'Advise on Downstream Reporting', body: 'Where the Indian company has further foreign investment implications for its own subsidiaries.' },
+  { num: '03', title: 'Report to the RBI', body: 'After the money comes in, the investment is reported to the RBI within the deadline. The forms, steps and fees are in the Form FC and RBI reporting guide.', formFcLink: true },
+  { num: '04', title: 'Advise on Downstream Reporting', body: 'Where the Indian company has further foreign investment implications for its own subsidiaries.' },
 ];
 
 const documents = [
@@ -177,32 +175,24 @@ const faqs = [
     a: 'The annual Foreign Liabilities and Assets (FLA) return is the main recurring obligation, required even for dormant companies that received FDI in a prior year, alongside any downstream investment reporting that applies.',
   },
   {
-    q: 'What is the full form of FC-GPR and FC-TRS?',
-    a: 'FC-GPR, also written FCGPR, stands for Foreign Currency Gross Provisional Return. It reports the issue of shares or convertible instruments by an Indian company to a person resident outside India. FC-TRS stands for Foreign Currency Transfer of Shares. It reports a transfer of shares between a resident and a non-resident. Both are filed on the RBI FIRMS portal.',
+    q: 'Who are the best FDI consultants in India?',
+    a: 'No ranking is reliable, so choose on fit. Look for a chartered accountant or company secretary who handles the investment decision (route, cap, price) and the RBI reporting together, can show recent matters in your sector, and quotes scope and fee before work starts. Ask who signs off the valuation and who files.',
   },
   {
-    q: 'What is the FIRMS portal and who files on it?',
-    a: "FIRMS is the RBI's Foreign Investment Reporting and Management System. The Indian company that received the foreign investment, or the resident party in a share transfer, submits FC-GPR and FC-TRS there through its AD Category I bank. Queries from the bank or the RBI are answered on the same portal.",
+    q: 'How do I get foreign investment into my Indian company?',
+    a: 'Confirm the sector route and cap, agree a price supported by a valuation, and receive the funds through banking channels. Allot shares within 60 days of receipt, or refund the money. Then report the investment to the RBI within the deadline. Investors linked to land-border countries need government approval first.',
   },
-  // PENDING CA CONFIRMATION: FC-TRS 60 day clock, earlier of transfer or receipt of funds
   {
-    q: 'What is the deadline to file FC-GPR and FC-TRS?',
-    a: 'FC-GPR is due within 30 days of allotting the shares. FC-TRS is due within 60 days of the transfer or of receiving the funds, whichever is earlier. Separately, shares must be allotted within 60 days of receiving the money, or the money is refunded within the next 15 days.',
+    q: 'Which sectors allow 100% FDI?',
+    a: 'Most sectors allow up to 100% FDI under the automatic route. Some sectors have lower caps or need government approval, and a few are closed to foreign investment, for example lotteries, gambling and betting, chit funds, nidhi companies and tobacco manufacturing. Caps change, so we check the current FDI policy for your sector.',
   },
-  // PENDING CA CONFIRMATION: late submission fee formula, and whether it applies to FC-TRS the same way
   {
-    q: 'What is the late submission fee for FC-GPR?',
-    a: 'A delayed FC-GPR is regularised by paying a late submission fee and then filing the report. For FC-GPR the fee is Rs 7,500 plus 0.01% of the transaction amount for each year of delay. Late FC-TRS filings are also regularised through the late submission route. Cases outside it go to compounding.',
+    q: 'Can a foreign company invest in an Indian LLP?',
+    a: 'Yes. A person resident outside India can invest in an LLP by capital contribution or profit share, but only in sectors where 100% FDI is allowed under the automatic route and there are no FDI linked performance conditions. The LLP reports the investment to the RBI within the prescribed time.',
   },
-  // PENDING CA CONFIRMATION: valuation certifier, chartered accountant or SEBI registered merchant banker
   {
-    q: 'Who can certify the valuation for FDI pricing?',
-    a: 'Shares issued to a non-resident cannot be priced below fair value, and the price is supported by a valuation certificate. The valuation must follow an internationally accepted pricing methodology and be certified by an eligible professional, such as a chartered accountant or a SEBI registered merchant banker. We confirm who qualifies for your deal.',
-  },
-  // PENDING CA CONFIRMATION: FLA revised return window to 30 September
-  {
-    q: 'When is the FLA return due, and who must file it?',
-    a: 'The FLA return, the annual return on Foreign Liabilities and Assets, is due by 15 July each year. Every Indian company that has received foreign investment files it with the RBI for the previous financial year, even if no new investment came in during the year. A revised return can be filed until 30 September.',
+    q: 'How does Press Note 3 affect my investor?',
+    a: 'Under Press Note 3 of 2020, an investor from a country that shares a land border with India, or with beneficial ownership in one, such as China or Bangladesh, needs government approval before investing in any sector. Press Note 2 of 2026 eased parts of this. We check your investor\'s ownership chain against the current position.',
   },
 ];
 
@@ -242,8 +232,8 @@ export default function FdiAdvisory() {
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="pt-32">
       <SEO
-        title="FDI Advisory: FC-GPR & FC-TRS Filing | Cash Stream Advisors"
-        description="CA-led FDI advisory for Indian companies and foreign investors: entry route, pricing, FC-GPR and FC-TRS filing on FIRMS, and FLA return. Book a consultation."
+        title="FDI Advisory: Route, Caps, Pricing | Cash Stream Advisors"
+        description="CA-led FDI advisory for foreign investors and Indian companies: entry route, sector caps, land-border check, pricing and RBI reporting. Book a consultation."
         url={pageUrl}
         structuredData={structuredData}
       />
@@ -257,14 +247,12 @@ export default function FdiAdvisory() {
               Foreign Direct Investment (FDI) Advisory
             </h1>
             <p className="text-xl md:text-2xl text-on-surface font-semibold leading-snug mb-5">
-              FC-GPR and FC-TRS filing on the RBI FIRMS portal, entry route and pricing, handled by a Chartered
-              Accountant.
+              Entry route, sector caps, pricing and RBI reporting for foreign investment in an Indian company,
+              handled by a Chartered Accountant.
             </p>
             <p className="text-lg md:text-xl text-secondary leading-relaxed mb-10">
-              When a non-resident invests in the equity of an Indian company, the clock starts running the moment
-              shares are allotted or transferred, not when someone gets around to the paperwork. We structure the
-              investment, confirm the route and the pricing, and file correctly with the RBI within the deadline,
-              before it becomes a compliance gap that costs more to fix than it would have to get right.
+              Looking for an FDI consultant? Our FDI advisory covers the investment decision (route, caps, land
+              border and price) and the RBI reporting that follows.
             </p>
             <ConsultButtons />
             <p className="font-label text-[11px] uppercase tracking-[0.14em] text-secondary mt-6">
@@ -326,20 +314,25 @@ export default function FdiAdvisory() {
             <div>
               <Eyebrow>Quick answer</Eyebrow>
               <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-primary">
-                How is foreign investment reported to the RBI?
+                Do I need government approval to invest in an Indian company?
               </h2>
               <p className="text-secondary leading-relaxed text-lg">
-                Foreign investment in an Indian company is reported to the RBI on the FIRMS portal. File Form FC-GPR
-                within 30 days of allotting shares to a non-resident and Form FC-TRS within 60 days of a share
-                transfer between a resident and a non-resident. Late filing attracts a late submission fee.
+                Most sectors are open to foreign investment under the automatic route, up to the sector cap, with no
+                prior approval. Some sectors, and any investment linked to a country that shares a land border with
+                India, need government approval first. Every investment is reported to the RBI afterwards.
+              </p>
+              <p className="mt-3.5">
+                <Link to="/fema-advisory/form-fc-rbi-reporting/" className="text-primary font-semibold underline underline-offset-2">
+                  Filing deadlines and forms: see Form FC and RBI reporting
+                </Link>
               </p>
             </div>
             <div className="bg-primary text-on-primary rounded-xl p-7 flex flex-col gap-4">
               <p className="font-label text-[11px] uppercase tracking-[0.16em] text-primary-fixed">
-                Not sure which form applies?
+                Not sure which route applies?
               </p>
               <p className="text-xl font-bold leading-snug">
-                Send us the deal papers. We confirm the form, the deadline and the pricing position.
+                Send us the term sheet. We confirm the route, the cap and the land border position.
               </p>
               <a
                 href={CONTACT_INFO.calendlyUrl}
@@ -355,26 +348,25 @@ export default function FdiAdvisory() {
         </motion.div>
       </section>
 
-      {/* ===== FDI REPORTING AT A GLANCE ===== */}
+      {/* ===== REPORTING SUMMARY ===== */}
       <section className="bg-surface-container-lowest py-20 md:py-24">
         <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
-          <Eyebrow>FDI reporting at a glance</Eyebrow>
+          <Eyebrow>After the money comes in</Eyebrow>
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
-            FC-GPR, FC-TRS and FLA return: forms and deadlines
+            Reporting to the RBI: the short version
           </h2>
           <p className="text-secondary max-w-3xl leading-relaxed mb-8">
-            Each deadline runs from the date shown, not from the day the paperwork is ready.
+            Every foreign investment is reported to the RBI, and the clock starts on the date shown.
           </p>
           <div className="border border-outline-variant/10 rounded-xl overflow-hidden shadow-sm">
             <div className="overflow-x-auto">
-              <table className="w-full text-sm text-left min-w-[760px]">
-                <caption className="sr-only">FC-GPR, FC-TRS and FLA return forms and deadlines</caption>
+              <table className="w-full text-sm text-left min-w-[640px]">
+                <caption className="sr-only">Reporting to the RBI: forms and deadlines</caption>
                 <thead>
                   <tr className="bg-primary text-on-primary font-label text-[11px] uppercase tracking-wider">
                     <th scope="col" className="px-6 py-3.5 font-semibold">Report</th>
                     <th scope="col" className="px-6 py-3.5 font-semibold">What it covers</th>
                     <th scope="col" className="px-6 py-3.5 font-semibold">Deadline</th>
-                    <th scope="col" className="px-6 py-3.5 font-semibold">Filed on</th>
                   </tr>
                 </thead>
                 <tbody className="bg-surface">
@@ -382,38 +374,26 @@ export default function FdiAdvisory() {
                     <th scope="row" className="px-6 py-3.5 font-bold text-primary text-left align-top">Form FC-GPR</th>
                     <td className="px-6 py-3.5 text-secondary align-top">Fresh issue of shares or convertible instruments to a non-resident</td>
                     <td className="px-6 py-3.5 font-label font-semibold text-on-surface align-top">Within 30 days of allotment</td>
-                    <td className="px-6 py-3.5 text-secondary align-top">FIRMS portal, through the AD bank</td>
                   </tr>
-                  {/* PENDING CA CONFIRMATION: FC-TRS 60 day clock runs from the earlier of transfer or receipt of funds */}
                   <tr className="border-t border-outline-variant/15 hover:bg-surface-container-lowest">
                     <th scope="row" className="px-6 py-3.5 font-bold text-primary text-left align-top">Form FC-TRS</th>
                     <td className="px-6 py-3.5 text-secondary align-top">Transfer of shares between a resident and a non-resident</td>
                     <td className="px-6 py-3.5 font-label font-semibold text-on-surface align-top">Within 60 days of the transfer or receipt of funds, whichever is earlier</td>
-                    <td className="px-6 py-3.5 text-secondary align-top">FIRMS portal, through the AD bank</td>
                   </tr>
                   <tr className="border-t border-outline-variant/15 hover:bg-surface-container-lowest">
                     <th scope="row" className="px-6 py-3.5 font-bold text-primary text-left align-top">Allotment window</th>
                     <td className="px-6 py-3.5 text-secondary align-top">Shares to be allotted after the foreign money arrives</td>
                     <td className="px-6 py-3.5 font-label font-semibold text-on-surface align-top">Within 60 days of receipt, or refund within 15 days</td>
-                    <td className="px-6 py-3.5 text-secondary align-top">Company records and the AD bank</td>
-                  </tr>
-                  {/* PENDING CA CONFIRMATION: FLA revised return window to 30 September */}
-                  <tr className="border-t border-outline-variant/15 hover:bg-surface-container-lowest">
-                    <th scope="row" className="px-6 py-3.5 font-bold text-primary text-left align-top">FLA return</th>
-                    <td className="px-6 py-3.5 text-secondary align-top">Annual return on Foreign Liabilities and Assets</td>
-                    <td className="px-6 py-3.5 font-label font-semibold text-on-surface align-top">By 15 July every year</td>
-                    <td className="px-6 py-3.5 text-secondary align-top">RBI online return portal</td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </div>
           <p className="text-secondary text-sm leading-relaxed mt-6 max-w-4xl">
-            Pricing cannot be below fair value for shares issued to a non-resident, and a valuation certificate
-            supports it. A late filing can be regularised, at a cost. See{' '}
-            <a href="#late-filing" className="text-primary font-semibold underline underline-offset-2">
-              what a late filing costs
-            </a>
+            The forms, the FIRMS steps, the FLA return and the cost of a late filing are in our{' '}
+            <Link to="/fema-advisory/form-fc-rbi-reporting/" className="text-primary font-semibold underline underline-offset-2">
+              full filing guide on the Form FC page
+            </Link>
             .
           </p>
           <div className="mt-8 bg-primary text-on-primary rounded-xl p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-5">
@@ -616,7 +596,7 @@ export default function FdiAdvisory() {
           <div className="grid md:grid-cols-2 gap-7">
             <div className="bg-surface-container-lowest border border-outline-variant/10 rounded-2xl p-7 shadow-sm">
               <span className="font-label text-[11px] uppercase tracking-[0.08em] text-secondary block mb-4">Decision 1</span>
-              <h3 className="font-bold text-[17px] text-on-surface mb-5">Which form: FC-GPR or FC-TRS?</h3>
+              <h3 className="font-bold text-[17px] text-on-surface mb-5">Which form: fresh issue or transfer?</h3>
               <div className="flex flex-col gap-0.5 rounded-lg overflow-hidden">
                 {formFork.map((opt) => (
                   <div key={opt.name} className={`p-5 ${opt.hi ? 'bg-primary text-on-primary' : 'bg-secondary-container'}`}>
@@ -759,12 +739,25 @@ export default function FdiAdvisory() {
         <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
           <Eyebrow light>How we work</Eyebrow>
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight mb-12">Our process, start to finish</h2>
-          <div className="grid md:grid-cols-3 gap-px bg-on-primary/10 rounded-xl overflow-hidden">
+          <div className="grid md:grid-cols-2 gap-px bg-on-primary/10 rounded-xl overflow-hidden">
             {processSteps.map((s) => (
               <div key={s.num} className={`p-7 ${s.emphasis ? 'bg-primary-container' : 'bg-primary'}`}>
                 <span className="font-label text-[13px] text-primary-fixed block mb-3">{s.num}</span>
                 <h3 className="font-bold text-[16px] mb-2">{s.title}</h3>
-                <p className="text-on-primary/75 text-[13.5px] leading-relaxed">{s.body}</p>
+                <p className="text-on-primary/75 text-[13.5px] leading-relaxed">
+                  {s.formFcLink ? (
+                    <>
+                      After the money comes in, the investment is reported to the RBI within the deadline. The
+                      forms, steps and fees are in the{' '}
+                      <Link to="/fema-advisory/form-fc-rbi-reporting/" className="text-primary-fixed underline hover:no-underline">
+                        Form FC and RBI reporting guide
+                      </Link>
+                      .
+                    </>
+                  ) : (
+                    s.body
+                  )}
+                </p>
               </div>
             ))}
           </div>
@@ -780,49 +773,6 @@ export default function FdiAdvisory() {
               Book a Consultation
             </a>
           </div>
-        </motion.div>
-      </section>
-
-      {/* ===== FILING ON THE FIRMS PORTAL, STEP BY STEP ===== */}
-      <section className="py-20 md:py-24">
-        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
-          <Eyebrow>FIRMS portal</Eyebrow>
-          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
-            Filing on the FIRMS portal, step by step
-          </h2>
-          <p className="text-secondary max-w-3xl leading-relaxed mb-10">
-            From the first term sheet to the filed acknowledgement, in the order it has to happen.
-          </p>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {[
-              { n: 1, title: 'Confirm route and pricing', body: 'Check the sector, the cap and whether a land border link needs approval. Fix the price against a valuation.' },
-              { n: 2, title: 'Receive the funds correctly', body: "Funds arrive through banking channels into the company's account. The AD bank issues the remittance evidence and the investor KYC details used in the filing." },
-              { n: 3, title: 'Allot or transfer within the window', body: 'Allot shares within 60 days of receiving the money, or refund it within 15 days. Complete the company law filings for the allotment.' },
-              { n: 4, title: 'Prepare the filing pack', body: 'Valuation certificate, remittance evidence, investor KYC, company secretary certificate, and the board and shareholder approvals.' },
-              { n: 5, title: 'File on FIRMS', body: 'The company submits the form on the FIRMS portal through its AD bank. Queries from the bank or the RBI are answered there.' },
-              { n: 6, title: 'Keep the record and diarise the FLA return', body: 'Keep the acknowledgement with the share records. Put the FLA return, due on 15 July, in the compliance calendar.' },
-            ].map((step) => (
-              <div key={step.n} className="bg-surface-container-low p-7 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
-                <div className="w-10 h-10 rounded-lg bg-primary text-on-primary flex items-center justify-center font-bold text-base mb-4">
-                  {step.n}
-                </div>
-                <h3 className="font-bold text-[16px] text-on-surface mb-2">{step.title}</h3>
-                <p className="text-secondary text-[14px] leading-relaxed">{step.body}</p>
-              </div>
-            ))}
-          </div>
-          {/* PENDING CA CONFIRMATION: FIRMS steps and filing pack, company submits through its AD bank with remittance evidence, KYC report and company secretary certificate */}
-          <p className="text-secondary text-sm leading-relaxed mt-8 max-w-4xl">
-            Also issuing shares to a foreign parent or taking an overseas loan? See{' '}
-            <Link to="/fema-advisory/form-fc-rbi-reporting/" className="text-primary font-semibold underline underline-offset-2">
-              Form FC and RBI reporting
-            </Link>{' '}
-            and{' '}
-            <Link to="/fema-advisory/fema-compliance/" className="text-primary font-semibold underline underline-offset-2">
-              FEMA compliance
-            </Link>
-            .
-          </p>
         </motion.div>
       </section>
 
@@ -844,6 +794,13 @@ export default function FdiAdvisory() {
               The exact document list depends on whether this is a fresh issuance or a transfer, and whether
               government approval is required. We confirm the specific requirements once we've reviewed your
               transaction.
+            </p>
+            <p className="text-secondary text-[14px] leading-relaxed mt-4">
+              Documents for the RBI filing pack are listed on the{' '}
+              <Link to="/fema-advisory/form-fc-rbi-reporting/" className="text-primary font-semibold underline underline-offset-2">
+                Form FC and RBI reporting page
+              </Link>
+              .
             </p>
           </div>
         </motion.div>
@@ -887,40 +844,6 @@ export default function FdiAdvisory() {
               ))}
             </ul>
           </div>
-
-          {/* ===== IF THE FILING IS LATE ===== */}
-          <div id="late-filing" className="max-w-4xl mt-10 bg-surface-container-lowest border border-outline-variant/10 border-l-[6px] border-l-primary rounded-xl p-8 shadow-sm">
-            <div className="flex items-center gap-4 mb-4">
-              <div className="w-11 h-11 rounded-lg bg-secondary-container flex items-center justify-center text-primary shrink-0">
-                <Clock size={22} />
-              </div>
-              <h3 className="text-xl md:text-2xl font-extrabold tracking-tight text-primary">
-                If the filing is late: the late submission fee
-              </h3>
-            </div>
-            {/* PENDING CA CONFIRMATION: late submission fee formula, and whether the same formula applies to FC-TRS */}
-            <p className="text-secondary leading-relaxed mb-6">
-              A delayed FC-GPR is regularised by paying a late submission fee and then filing the report. For FC-GPR
-              the fee is Rs 7,500 plus 0.01% of the transaction amount for each year of delay. Contraventions outside
-              this route go to compounding, which takes longer and costs more. A pending filing also surfaces in due
-              diligence for the next funding round.
-            </p>
-            <div className="grid md:grid-cols-[1fr_auto_1fr] gap-4 items-stretch">
-              <div className="bg-surface border border-outline-variant/10 rounded-lg p-5">
-                <p className="font-label text-[11px] uppercase tracking-[0.12em] text-secondary mb-1.5">Deadline missed</p>
-                <p className="text-lg font-bold text-on-surface">FC-GPR or FC-TRS</p>
-                <p className="text-secondary text-sm mt-1">Filed after the due date</p>
-              </div>
-              <div className="flex items-center justify-center text-primary">
-                <ArrowRight size={28} className="md:rotate-0 rotate-90" />
-              </div>
-              <div className="bg-primary text-on-primary rounded-lg p-5">
-                <p className="font-label text-[11px] uppercase tracking-[0.12em] text-primary-fixed mb-1.5">Late submission fee</p>
-                <p className="text-lg font-bold">Rs 7,500 plus 0.01% a year</p>
-                <p className="text-on-primary/80 text-sm mt-1">of the transaction amount, for each year of delay</p>
-              </div>
-            </div>
-          </div>
         </motion.div>
       </section>
 
@@ -939,39 +862,6 @@ export default function FdiAdvisory() {
               due <strong className="text-on-surface">15 July</strong> each year, a recurring obligation that
               applies even to dormant companies that received FDI in a prior year and have had no activity since.
             </p>
-          </div>
-        </motion.div>
-      </section>
-
-      {/* ===== COMPLIANCE CALENDAR ===== */}
-      <section className="py-20 md:py-24">
-        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
-          <Eyebrow>Compliance calendar</Eyebrow>
-          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
-            FDI compliance calendar: from funds received to FLA return
-          </h2>
-          <p className="text-secondary max-w-3xl leading-relaxed mb-10">
-            Four dates to diarise for every foreign investment, in order.
-          </p>
-          <div className="grid md:grid-cols-4 gap-6">
-            {[
-              { n: 1, title: 'Funds received', when: 'Day 0', note: 'The 60 day allotment clock starts' },
-              { n: 2, title: 'Shares allotted', when: 'Within 60 days of receipt', note: 'Otherwise refund within 15 days' },
-              { n: 3, title: 'FC-GPR or FC-TRS filed', when: '30 days from allotment, or 60 days from a transfer', note: 'FIRMS portal' },
-              { n: 4, title: 'FLA return filed', when: 'By 15 July every year', note: 'Revised return until 30 September' },
-            ].map((item) => (
-              <div key={item.n} className="bg-surface-container-low border border-outline-variant/10 rounded-xl p-6 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
-                <div className="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-base mb-4">
-                  {item.n}
-                </div>
-                <h3 className="font-bold text-[16px] text-on-surface mb-2">{item.title}</h3>
-                <p className="text-on-surface text-[14.5px] font-semibold mb-3">{item.when}</p>
-                {/* PENDING CA CONFIRMATION (item 4 only): FLA revised return window to 30 September */}
-                <span className="font-label text-[11px] uppercase tracking-[0.1em] font-semibold text-primary bg-secondary-fixed/60 px-3 py-1.5 rounded-full inline-block">
-                  {item.note}
-                </span>
-              </div>
-            ))}
           </div>
         </motion.div>
       </section>
@@ -1015,24 +905,22 @@ export default function FdiAdvisory() {
         </motion.div>
       </section>
 
-      {/* ===== WHAT WE CHECK BEFORE WE FILE ===== */}
+      {/* ===== WHAT WE CHECK BEFORE THE INVESTMENT CLOSES ===== */}
       <section className="py-20 md:py-24">
         <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
           <Eyebrow>Our process</Eyebrow>
           <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
-            What we check before we file
+            What we check before the investment closes
           </h2>
           <p className="text-secondary max-w-3xl leading-relaxed mb-10">
-            Six checks on every FC-GPR and FC-TRS, before the form goes to the AD bank.
+            Four checks on every deal, before any money moves.
           </p>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid md:grid-cols-2 gap-6">
             {[
               { chip: 'Check 1', title: 'Route and sector cap', body: 'The cap and the route as they stood on the date of investment, not as they stand today.' },
               { chip: 'Check 2', title: 'Land border and beneficial ownership', body: 'Whether any investor in the chain triggers the government route.' },
               { chip: 'Check 3', title: 'Price against fair value', body: 'The valuation date, the method and whether the price sits on the right side of fair value.' },
-              { chip: 'Check 4', title: 'Dates', body: 'Receipt of funds, allotment and transfer dates, matched against the 30 and 60 day clocks.' },
-              { chip: 'Check 5', title: 'Instrument terms', body: 'Conversion terms and warrant terms are fixed at issue and match the shareholder agreement.' },
-              { chip: 'Check 6', title: 'Documents agree', body: 'Investor names, amounts and bank references are identical across the remittance evidence, the KYC and the board records.' },
+              { chip: 'Check 4', title: 'Dates', body: 'Receipt of funds and the allotment window, so the 60 day rule is met.' },
             ].map((item) => (
               <div key={item.chip} className="bg-surface-container-low p-7 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
                 <span className="font-label text-[11px] uppercase tracking-[0.1em] font-semibold text-primary bg-secondary-fixed/60 px-3 py-1.5 rounded-full inline-block mb-4">

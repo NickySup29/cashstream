@@ -1,7 +1,7 @@
 import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
-import { Mail, MessageCircle, Plus, ArrowRight, CheckCircle2, ShieldAlert } from 'lucide-react';
+import { Mail, MessageCircle, Plus, ArrowRight, CheckCircle2, ShieldAlert, Clock } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
@@ -191,6 +191,26 @@ const faqs = [
     q: 'How much does RBI/FEMA reporting support cost?',
     a: 'Fees depend on how many forms apply, whether there\'s a backlog to reconcile, and whether ongoing calendar management is included, and are discussed transparently during your initial consultation before any work begins.',
   },
+  {
+    q: 'What is the full form of FC-GPR and FC-TRS?',
+    a: 'FC-GPR, also written FCGPR, stands for Foreign Currency Gross Provisional Return. It reports the issue of shares or convertible instruments by an Indian company to a person resident outside India. FC-TRS stands for Foreign Currency Transfer of Shares. It reports a transfer of shares between a resident and a non-resident. Both are filed on the RBI FIRMS portal.',
+  },
+  {
+    q: 'What is the FIRMS portal and who files on it?',
+    a: "FIRMS is the RBI's Foreign Investment Reporting and Management System. The Indian company that received the foreign investment, or the resident party in a share transfer, submits FC-GPR and FC-TRS there through its AD Category I bank. Queries from the bank or the RBI are answered on the same portal.",
+  },
+  {
+    q: 'What is the deadline to file FC-GPR and FC-TRS?',
+    a: 'FC-GPR is due within 30 days of allotting the shares. FC-TRS is due within 60 days of the transfer or of receiving the funds, whichever is earlier. Separately, shares must be allotted within 60 days of receiving the money, or the money is refunded within the next 15 days.',
+  },
+  {
+    q: 'What is the late submission fee for FC-GPR?',
+    a: 'A delayed FC-GPR is regularised by paying a late submission fee and then filing the report. For FC-GPR the fee is Rs 7,500 plus 0.01% of the transaction amount for each year of delay. Late FC-TRS filings are also regularised through the late submission route. Cases outside it go to compounding.',
+  },
+  {
+    q: 'When is the FLA return due, and who must file it?',
+    a: 'The FLA return, the annual return on Foreign Liabilities and Assets, is due by 15 July each year. Every Indian company that has received foreign investment files it with the RBI for the previous financial year, even if no new investment came in during the year. A revised return can be filed until 30 September.',
+  },
 ];
 
 export default function FormFcRbiReporting() {
@@ -229,8 +249,8 @@ export default function FormFcRbiReporting() {
   return (
     <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} className="pt-32">
       <SEO
-        title="FCGPR, FC-TRS & Form FC Filing on the RBI FIRMS Portal"
-        description="FCGPR, FC-TRS, Form FC, FLA and ECB-2 filing on the RBI FIRMS portal: registration, filing, and AD bank coordination, every deadline tracked."
+        title="FCGPR (FC-GPR) and FC-TRS Filing: Forms, Deadlines, Fees"
+        description="FCGPR, FC-GPR and FC-TRS filing on the RBI FIRMS portal: forms, deadlines, late submission fee and AD bank coordination, CA led. Book a consultation today."
         url={pageUrl}
         structuredData={structuredData}
       />
@@ -247,6 +267,9 @@ export default function FormFcRbiReporting() {
               FCGPR, FC-TRS, Form FC, the FLA return and ECB-2 are RBI filings made on the FIRMS portal, each with its own deadline. We handle the portal registration, the form preparation and the AD bank coordination, and we track every recurring deadline, so a filing due in July doesn't get discovered in August.
             </p>
             <ConsultButtons />
+            <p className="font-label text-[11px] uppercase tracking-[0.14em] text-secondary mt-6">
+              Updated December 2026
+            </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <div className="flex-1 min-w-[240px] flex items-start gap-3 bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-4 shadow-sm">
                 <div className="w-6 h-6 rounded-full bg-primary-fixed flex items-center justify-center shrink-0 mt-0.5">
@@ -292,6 +315,42 @@ export default function FormFcRbiReporting() {
             <p className="mt-6 pt-5 border-t border-on-primary/15 text-sm text-on-primary/80">
               Illustrative recent outcomes. Every case turns on its own facts.
             </p>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* ===== QUICK ANSWER ===== */}
+      <section className="py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <div className="grid grid-cols-1 lg:grid-cols-[1.6fr_1fr] gap-10 lg:gap-12 items-center bg-surface-container-lowest border border-outline-variant/10 border-l-[6px] border-l-primary rounded-xl p-8 md:p-10 shadow-sm transition-all duration-300 hover:shadow-md hover:-translate-y-0.5">
+            <div>
+              <Eyebrow>Quick answer</Eyebrow>
+              <h2 className="text-2xl md:text-4xl font-extrabold tracking-tight mb-4 text-primary">
+                What are the FCGPR and FC-TRS deadlines?
+              </h2>
+              <p className="text-secondary leading-relaxed text-lg">
+                File Form FC-GPR within 30 days of allotting shares to a non-resident and Form FC-TRS within 60 days
+                of a share transfer between a resident and a non-resident, both on the RBI FIRMS portal. The FLA
+                return is due by 15 July every year. Late filing attracts a late submission fee.
+              </p>
+            </div>
+            <div className="bg-primary text-on-primary rounded-xl p-7 flex flex-col gap-4">
+              <p className="font-label text-[11px] uppercase tracking-[0.16em] text-primary-fixed">
+                Deadline close or already missed?
+              </p>
+              <p className="text-xl font-bold leading-snug">
+                Send us the dates. We tell you where you stand and what it costs to fix.
+              </p>
+              <a
+                href={CONTACT_INFO.calendlyUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                data-ga-event="book_consultation_click"
+                className="self-start bg-surface-container-lowest text-primary px-6 py-3 rounded-lg font-bold text-sm transition-all active:scale-95"
+              >
+                Book a Consultation
+              </a>
+            </div>
           </div>
         </motion.div>
       </section>
@@ -388,6 +447,54 @@ export default function FormFcRbiReporting() {
         </motion.div>
       </section>
 
+      {/* ===== WHAT EACH FORM REPORTS ===== */}
+      <section className="bg-surface-container-lowest py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <Eyebrow>The two inbound forms</Eyebrow>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
+            What FC-GPR and FC-TRS each report
+          </h2>
+          <p className="text-secondary text-[15.5px] max-w-2xl mb-10">
+            Both report foreign investment into an Indian company. They differ in what happened to the shares.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            <div className="bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-7 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+              <span className="font-label text-[11px] uppercase tracking-[0.1em] font-semibold text-primary bg-secondary-fixed/60 px-3 py-1.5 rounded-full inline-block mb-4">
+                New shares
+              </span>
+              <h3 className="font-bold text-[17px] text-on-surface mb-2">Form FC-GPR</h3>
+              <p className="text-on-surface text-[14.5px] leading-relaxed mb-3">
+                Foreign Currency Gross Provisional Return, also written FCGPR.
+              </p>
+              <p className="text-secondary text-[13.5px] leading-relaxed">
+                Filed by the Indian company when it issues shares or convertible instruments to a person resident
+                outside India. Due within 30 days of allotment.
+              </p>
+            </div>
+            <div className="bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-7 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+              <span className="font-label text-[11px] uppercase tracking-[0.1em] font-semibold text-primary bg-secondary-fixed/60 px-3 py-1.5 rounded-full inline-block mb-4">
+                Existing shares
+              </span>
+              <h3 className="font-bold text-[17px] text-on-surface mb-2">Form FC-TRS</h3>
+              <p className="text-on-surface text-[14.5px] leading-relaxed mb-3">
+                Foreign Currency Transfer of Shares.
+              </p>
+              <p className="text-secondary text-[13.5px] leading-relaxed">
+                Filed when shares already in issue move between a resident and a non-resident. Due within 60 days of
+                the transfer or receipt of funds, whichever is earlier.
+              </p>
+            </div>
+          </div>
+          <p className="text-secondary text-sm leading-relaxed mt-8 max-w-4xl">
+            Deciding the route, cap or price before the money comes in? Start with{' '}
+            <Link to="/fema-advisory/fdi-advisory/" className="text-primary font-semibold underline underline-offset-2">
+              FDI advisory
+            </Link>
+            .
+          </p>
+        </motion.div>
+      </section>
+
       {/* ===== RBI FILING DEADLINES TABLE ===== */}
       <section id="rbi-deadlines" aria-labelledby="due-heading" className="bg-surface-container-lowest py-20 md:py-24">
         <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
@@ -425,6 +532,13 @@ export default function FormFcRbiReporting() {
                   </td>
                 </tr>
                 <tr className="block md:table-row p-5 md:p-0 border-t border-outline-variant/20 first:border-t-0 md:[&:first-child>*]:border-t-0 hover:bg-surface-container-low/40">
+                  <th scope="row" className="block md:table-cell md:w-[22%] p-0 md:px-7 md:py-5 mb-2.5 md:mb-0 md:border-t md:border-outline-variant/20 align-top text-xl font-bold tracking-tight text-primary text-left">Allotment Window</th>
+                  <td className="block md:table-cell md:w-1/2 p-0 md:px-7 md:py-5 mb-3 md:mb-0 md:border-t md:border-outline-variant/20 align-top text-[16.5px] text-on-surface">Shares to be allotted after the foreign money arrives: within 60 days of receipt, or refund within 15 days.</td>
+                  <td className="block md:table-cell md:w-[28%] p-0 md:px-7 md:py-5 md:border-t md:border-outline-variant/20 align-top">
+                    <span className="inline-block px-3 py-1.5 rounded-[999px] bg-tertiary-fixed text-tertiary text-[13px] font-semibold whitespace-nowrap">Event-triggered</span>
+                  </td>
+                </tr>
+                <tr className="block md:table-row p-5 md:p-0 border-t border-outline-variant/20 first:border-t-0 md:[&:first-child>*]:border-t-0 hover:bg-surface-container-low/40">
                   <th scope="row" className="block md:table-cell md:w-[22%] p-0 md:px-7 md:py-5 mb-2.5 md:mb-0 md:border-t md:border-outline-variant/20 align-top text-xl font-bold tracking-tight text-primary text-left">FLA Return</th>
                   <td className="block md:table-cell md:w-1/2 p-0 md:px-7 md:py-5 mb-3 md:mb-0 md:border-t md:border-outline-variant/20 align-top text-[16.5px] text-on-surface">By 15 July every year, due even if audited financials aren't ready, provisional figures should be used, with a revised filing later. A revised return can be filed up to 30 September once audited figures are final.</td>
                   <td className="block md:table-cell md:w-[28%] p-0 md:px-7 md:py-5 md:border-t md:border-outline-variant/20 align-top">
@@ -448,6 +562,13 @@ export default function FormFcRbiReporting() {
               </tbody>
             </table>
           </div>
+          <p className="text-secondary text-[14px] leading-relaxed mt-6 max-w-3xl">
+            A late filing can be regularised, at a cost. See{' '}
+            <a href="#late-filing" className="text-primary font-semibold underline underline-offset-2">
+              what a late filing costs
+            </a>
+            .
+          </p>
 
           <div className="mt-6 bg-primary text-on-primary rounded-xl p-8 grid gap-5 md:grid-cols-[1.6fr_1fr] md:items-center md:gap-10">
             <p className="text-[17px] leading-relaxed text-on-primary/90">
@@ -517,6 +638,37 @@ export default function FormFcRbiReporting() {
         </motion.div>
       </section>
 
+      {/* ===== FIRMS FILING STEPS ===== */}
+      <section className="bg-surface-container-lowest py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <Eyebrow>FIRMS portal</Eyebrow>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
+            Filing FC-GPR and FC-TRS on the FIRMS portal, step by step
+          </h2>
+          <p className="text-secondary text-[15.5px] max-w-2xl mb-10">
+            From the foreign money arriving to the filed acknowledgement, in the order it has to happen.
+          </p>
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {[
+              { n: 1, title: 'Confirm route and pricing', body: 'Check that the investment fits the route and the price sits on the right side of fair value. This is decided before the money moves.' },
+              { n: 2, title: 'Receive the funds correctly', body: "Funds arrive through banking channels into the company's account. The AD bank issues the remittance evidence and the investor KYC details used in the filing." },
+              { n: 3, title: 'Allot or transfer within the window', body: 'Allot shares within 60 days of receiving the money, or refund it within 15 days. Complete the company law filings for the allotment.' },
+              { n: 4, title: 'Prepare the filing pack', body: 'Valuation certificate, remittance evidence, investor KYC, company secretary certificate, and the board and shareholder approvals.' },
+              { n: 5, title: 'File on FIRMS', body: 'The company submits the form on the FIRMS portal through its AD bank. Queries from the bank or the RBI are answered there.' },
+              { n: 6, title: 'Keep the record and diarise the FLA return', body: 'Keep the acknowledgement with the share records. Put the FLA return, due on 15 July, in the compliance calendar.' },
+            ].map((step) => (
+              <div key={step.n} className="bg-surface-container-low p-7 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+                <div className="w-10 h-10 rounded-lg bg-primary text-on-primary flex items-center justify-center font-bold text-base mb-4">
+                  {step.n}
+                </div>
+                <h3 className="font-bold text-[16px] text-on-surface mb-2">{step.title}</h3>
+                <p className="text-secondary text-[14px] leading-relaxed">{step.body}</p>
+              </div>
+            ))}
+          </div>
+        </motion.div>
+      </section>
+
       {/* ===== PROCESS ===== */}
       <section className="bg-primary text-on-primary py-20 md:py-24">
         <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
@@ -542,6 +694,38 @@ export default function FormFcRbiReporting() {
             >
               Book a Consultation
             </a>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* ===== COMPLIANCE CALENDAR ===== */}
+      <section className="py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <Eyebrow>Compliance calendar</Eyebrow>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
+            Compliance calendar: from funds received to FLA return
+          </h2>
+          <p className="text-secondary max-w-3xl leading-relaxed mb-10">
+            Four dates to diarise for every foreign investment, in order.
+          </p>
+          <div className="grid md:grid-cols-4 gap-6">
+            {[
+              { n: 1, title: 'Funds received', when: 'Day 0', note: 'The 60 day allotment clock starts' },
+              { n: 2, title: 'Shares allotted', when: 'Within 60 days of receipt', note: 'Otherwise refund within 15 days' },
+              { n: 3, title: 'FC-GPR or FC-TRS filed', when: '30 days from allotment, or 60 days from a transfer', note: 'FIRMS portal' },
+              { n: 4, title: 'FLA return filed', when: 'By 15 July every year', note: 'Revised return until 30 September' },
+            ].map((item) => (
+              <div key={item.n} className="bg-surface-container-low border border-outline-variant/10 rounded-xl p-6 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+                <div className="w-10 h-10 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold text-base mb-4">
+                  {item.n}
+                </div>
+                <h3 className="font-bold text-[16px] text-on-surface mb-2">{item.title}</h3>
+                <p className="text-on-surface text-[14.5px] font-semibold mb-3">{item.when}</p>
+                <span className="font-label text-[11px] uppercase tracking-[0.1em] font-semibold text-primary bg-secondary-fixed/60 px-3 py-1.5 rounded-full inline-block">
+                  {item.note}
+                </span>
+              </div>
+            ))}
           </div>
         </motion.div>
       </section>
@@ -585,6 +769,69 @@ export default function FormFcRbiReporting() {
                 <p className="text-secondary text-[14.5px] leading-relaxed">{m.body}</p>
               </div>
             ))}
+          </div>
+        </motion.div>
+      </section>
+
+      {/* ===== IF THE FILING IS LATE ===== */}
+      <section id="late-filing" className="py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <div className="max-w-4xl bg-surface-container-lowest border border-outline-variant/10 border-l-[6px] border-l-primary rounded-xl p-8 shadow-sm">
+            <div className="flex items-center gap-4 mb-4">
+              <div className="w-11 h-11 rounded-lg bg-secondary-container flex items-center justify-center text-primary shrink-0">
+                <Clock size={22} />
+              </div>
+              <h3 className="text-xl md:text-2xl font-extrabold tracking-tight text-primary">
+                If the filing is late: the late submission fee
+              </h3>
+            </div>
+            <p className="text-secondary leading-relaxed mb-6">
+              A delayed FC-GPR is regularised by paying a late submission fee and then filing the report. For FC-GPR
+              the fee is Rs 7,500 plus 0.01% of the transaction amount for each year of delay. Contraventions outside
+              this route go to compounding, which takes longer and costs more. A pending filing also surfaces in due
+              diligence for the next funding round.
+            </p>
+            <div className="grid md:grid-cols-[1fr_auto_1fr] gap-4 items-stretch">
+              <div className="bg-surface border border-outline-variant/10 rounded-lg p-5">
+                <p className="font-label text-[11px] uppercase tracking-[0.12em] text-secondary mb-1.5">Deadline missed</p>
+                <p className="text-lg font-bold text-on-surface">FC-GPR or FC-TRS</p>
+                <p className="text-secondary text-sm mt-1">Filed after the due date</p>
+              </div>
+              <div className="flex items-center justify-center text-primary">
+                <ArrowRight size={28} className="md:rotate-0 rotate-90" />
+              </div>
+              <div className="bg-primary text-on-primary rounded-lg p-5">
+                <p className="font-label text-[11px] uppercase tracking-[0.12em] text-primary-fixed mb-1.5">Late submission fee</p>
+                <p className="text-lg font-bold">Rs 7,500 plus 0.01% a year</p>
+                <p className="text-on-primary/80 text-sm mt-1">of the transaction amount, for each year of delay</p>
+              </div>
+            </div>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* ===== PRICING POINTER ===== */}
+      <section className="bg-surface-container-lowest py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <Eyebrow>Valuation and pricing</Eyebrow>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
+            The valuation certificate behind the filing
+          </h2>
+          <p className="text-secondary text-[15.5px] max-w-2xl mb-10">
+            Shares issued to a non-resident cannot be priced below fair value, and the filing is supported by a
+            valuation certificate. The pricing rules for each type of transaction, and the instruments they apply
+            to, are on our FDI advisory page.
+          </p>
+          <div className="bg-surface-container-lowest border border-outline-variant/10 rounded-xl p-6 md:p-7 flex flex-wrap gap-4 items-center justify-between">
+            <p className="text-on-surface text-[15.5px] max-w-xl m-0">
+              Investing in an Indian company? Start with FDI advisory: route, sector caps, land border and pricing.
+            </p>
+            <Link
+              to="/fema-advisory/fdi-advisory/"
+              className="px-7 py-3.5 rounded-lg font-bold text-sm bg-primary text-on-primary hover:bg-primary-container transition-all active:scale-95 whitespace-nowrap"
+            >
+              Go to FDI advisory
+            </Link>
           </div>
         </motion.div>
       </section>
@@ -697,6 +944,35 @@ export default function FormFcRbiReporting() {
               <strong className="text-on-surface">Reviewed by Cash Stream Advisors,</strong> Chartered Accountants
               with 6+ years handling RBI and FEMA reporting compliance.
             </p>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* ===== WHAT WE CHECK BEFORE WE FILE ===== */}
+      <section className="py-20 md:py-24">
+        <motion.div className="max-w-screen-2xl mx-auto px-8" {...revealProps}>
+          <Eyebrow>Our process</Eyebrow>
+          <h2 className="text-3xl md:text-4xl font-extrabold tracking-tight text-primary mb-4">
+            What we check before we file
+          </h2>
+          <p className="text-secondary max-w-3xl leading-relaxed mb-10">
+            Four checks on every FC-GPR and FC-TRS, before the form goes to the AD bank.
+          </p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              { chip: 'Check 1', title: 'The right form', body: 'New shares go on FC-GPR, shares already in issue go on FC-TRS. A wrong form means a refiling and a fresh clock.' },
+              { chip: 'Check 2', title: 'Dates', body: 'Receipt of funds, allotment and transfer dates, matched against the 30 and 60 day clocks.' },
+              { chip: 'Check 3', title: 'Instrument terms', body: 'Conversion terms and warrant terms are fixed at issue and match the shareholder agreement.' },
+              { chip: 'Check 4', title: 'Documents agree', body: 'Investor names, amounts and bank references are identical across the remittance evidence, the KYC and the board records.' },
+            ].map((item) => (
+              <div key={item.chip} className="bg-surface-container-low p-7 rounded-xl border border-outline-variant/10 shadow-sm hover:shadow-md hover:-translate-y-0.5 transition-all duration-300">
+                <span className="font-label text-[11px] uppercase tracking-[0.1em] font-semibold text-primary bg-secondary-fixed/60 px-3 py-1.5 rounded-full inline-block mb-4">
+                  {item.chip}
+                </span>
+                <h3 className="font-bold text-[16px] text-on-surface mb-2">{item.title}</h3>
+                <p className="text-secondary text-[14px] leading-relaxed">{item.body}</p>
+              </div>
+            ))}
           </div>
         </motion.div>
       </section>

@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { MessageCircle, Mail, ArrowRight, Plus, Info } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
 
@@ -481,7 +482,7 @@ export default function WithholdingTax() {
           </p>
           <div className="flex flex-wrap items-center gap-4 gap-y-3">
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('hero')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 flex items-center gap-2 bg-primary text-on-primary hover:bg-primary-container"
             >
               <Mail size={16} />
@@ -523,7 +524,7 @@ export default function WithholdingTax() {
               <p className="font-label text-[11px] uppercase tracking-[0.16em] text-primary-fixed">In one line</p>
               <p className="text-xl font-bold leading-snug">The rate depends on what the payment is, and whether a treaty applies.</p>
               <a
-                href={CONTACT_INFO.calendlyUrl}
+                href={buildCalendlyUrl('inline')}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-ga-event="book_consultation_click"
@@ -713,7 +714,7 @@ export default function WithholdingTax() {
                 You're an Indian business making a payment and need to know what to deduct. You're in the right place.
               </p>
               <a
-                href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+                href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
                 className="self-start bg-primary-fixed text-on-primary-fixed px-6 py-3 rounded-lg font-bold text-sm hover:opacity-90"
               >
                 Book a Consultation
@@ -772,7 +773,7 @@ export default function WithholdingTax() {
           </div>
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <span className="text-secondary italic text-sm">Talk to a Tax Expert before your next remittance</span>
-            <a href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm">
+            <a href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm">
               Book a Consultation
             </a>
           </div>
@@ -852,7 +853,7 @@ export default function WithholdingTax() {
           </div>
           <div className="mt-8 flex flex-wrap items-center gap-4">
             <span className="text-secondary italic text-sm">Confirm the exact rate for your payment</span>
-            <a href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm">
+            <a href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm">
               Book a Consultation
             </a>
           </div>
@@ -1011,7 +1012,7 @@ export default function WithholdingTax() {
               <h3 className="font-bold text-2xl leading-tight">Vendor in a country not listed here?</h3>
               <p className="text-[15.5px] leading-relaxed">Tell us the country and the type of payment and we will confirm the treaty rate and the conditions before you pay.</p>
               <a
-                href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+                href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
                 className="self-start mt-1 bg-on-primary-fixed text-primary-fixed px-6 py-3 rounded-lg font-bold text-sm transition-all active:scale-95"
               >
                 Book a Consultation
@@ -1092,7 +1093,7 @@ export default function WithholdingTax() {
               Send the invoice and contract and we will confirm the rate and certificate before your bank asks.
             </p>
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="shrink-0 bg-surface-container-lowest text-primary px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95"
             >
               Book a Consultation
@@ -1212,7 +1213,7 @@ export default function WithholdingTax() {
           </ul>
           <div className="mt-10 flex flex-wrap items-center gap-4">
             <span className="text-secondary italic text-sm">Have these ready?</span>
-            <a href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm">
+            <a href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold text-sm">
               Book a Consultation
             </a>
           </div>
@@ -1381,7 +1382,7 @@ export default function WithholdingTax() {
               Get the classification and the certificate sorted before the remittance goes out.
             </p>
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('final_cta')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="relative z-10 inline-flex items-center gap-2 px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 bg-surface-container-lowest text-primary hover:bg-surface-bright"
             >
               <Mail size={16} />

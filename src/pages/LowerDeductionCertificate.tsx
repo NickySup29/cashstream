@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { MessageCircle, Mail, ArrowRight, Plus } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
 
@@ -327,7 +328,7 @@ function ConsultButtons({ invert = false }: { invert?: boolean }) {
   return (
     <div className="flex flex-wrap gap-4">
       <a
-        href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+        href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
         className={`px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 flex items-center gap-2 ${
           invert
             ? 'bg-surface-container-lowest text-primary hover:bg-surface-bright'

@@ -30,6 +30,7 @@ const WHATSAPP_URL = whatsappUrlForPath('/international-taxation/foreign-company
 
 type IconType = ComponentType<SVGProps<SVGSVGElement>>;
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 
 const pageUrl = 'https://cashstreamadvisors.com/international-taxation/foreign-company-tds-refund/';
@@ -326,7 +327,7 @@ function ConsultButtons({ invert = false, center = false }: { invert?: boolean; 
   return (
     <div className={`flex flex-wrap gap-4 ${center ? 'justify-center' : ''}`}>
       <a
-        href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+        href={buildCalendlyUrl('hero')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
         className={`px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 flex items-center gap-2 ${
           invert
             ? 'bg-surface-container-lowest text-primary hover:bg-surface-bright'
@@ -826,7 +827,7 @@ export default function ForeignCompanyTdsRefund() {
               worth pursuing, before you commit to a full consultation.
             </span>
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('self_check')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="px-7 py-3.5 rounded-lg font-bold text-sm md:text-base bg-primary text-on-primary hover:bg-primary-container transition-all active:scale-95 inline-flex items-center gap-2"
             >
               <Mail size={16} />
@@ -862,7 +863,7 @@ export default function ForeignCompanyTdsRefund() {
               the money is credited.
             </p>
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('process')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="px-7 py-3.5 rounded-lg font-bold text-sm md:text-base bg-surface-container-lowest text-primary hover:bg-surface-bright transition-all active:scale-95 inline-flex items-center gap-2 shrink-0"
             >
               <Mail size={16} />
@@ -902,7 +903,7 @@ export default function ForeignCompanyTdsRefund() {
               case doesn't sit untouched for months.
             </span>
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('fees_timeline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="px-7 py-3.5 rounded-lg font-bold text-sm md:text-base bg-primary text-on-primary hover:bg-primary-container transition-all active:scale-95 inline-flex items-center gap-2"
             >
               <Mail size={16} />
@@ -1067,7 +1068,7 @@ export default function ForeignCompanyTdsRefund() {
               You've seen how we work. The next step is a conversation about your specific case.
             </p>
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('why_choose')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="px-7 py-3.5 rounded-lg font-bold text-sm md:text-base bg-primary text-on-primary hover:bg-primary-container transition-all active:scale-95 inline-flex items-center gap-2 shrink-0"
             >
               <Mail size={16} />
@@ -1115,7 +1116,7 @@ export default function ForeignCompanyTdsRefund() {
           </div>
           <div className="mt-8">
             <a
-              href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+              href={buildCalendlyUrl('final_cta')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
               className="px-7 py-3.5 rounded-lg font-bold text-sm md:text-base bg-primary text-on-primary hover:bg-primary-container transition-all active:scale-95 inline-flex items-center gap-2"
             >
               <Mail size={16} />

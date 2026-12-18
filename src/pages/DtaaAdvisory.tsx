@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { MessageCircle, Mail, Plus } from 'lucide-react';
 import { US, GB, SG, MU, DE, AU, AE, FR, NL } from 'country-flag-icons/react/3x2';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
 
@@ -249,7 +250,7 @@ function ConsultButtons({ invert = false }: { invert?: boolean }) {
   return (
     <div className="flex flex-wrap gap-4 justify-center">
       <a
-        href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
+        href={buildCalendlyUrl('hero')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click"
         className={`px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 flex items-center gap-2 ${
           invert
             ? 'bg-surface-container-lowest text-primary hover:bg-surface-bright'
@@ -372,7 +373,7 @@ export default function DtaaAdvisory() {
               transition={{ duration: 0.5, ease: 'easeOut', delay: 0.2 }}
             >
               <div className="flex flex-wrap gap-4">
-                <a href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 inline-flex items-center gap-2">
+                <a href={buildCalendlyUrl('inline')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="bg-primary text-on-primary px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 inline-flex items-center gap-2">
                   Book a Consultation
                 </a>
                 <a href={WHATSAPP_URL} className="border border-primary text-primary px-7 py-3.5 rounded-lg font-bold text-sm md:text-base transition-all active:scale-95 inline-flex items-center gap-2">
@@ -436,7 +437,7 @@ export default function DtaaAdvisory() {
               <p className="font-label text-[11px] uppercase tracking-[0.16em] text-primary-fixed">In one line</p>
               <p className="text-xl font-bold leading-snug">A treaty decides who taxes first and gives relief in the other country.</p>
               <a
-                href={CONTACT_INFO.calendlyUrl}
+                href={buildCalendlyUrl('inline')}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-ga-event="book_consultation_click"
@@ -636,7 +637,7 @@ export default function DtaaAdvisory() {
           <div className="mt-6 flex flex-wrap gap-6 items-center justify-between">
             <p className="text-primary text-lg">Not sure which article applies to your income? Book a Consultation and we will map it for you.</p>
             <a
-              href={CONTACT_INFO.calendlyUrl}
+              href={buildCalendlyUrl('inline')}
               target="_blank"
               rel="noopener noreferrer"
               data-ga-event="book_consultation_click"
@@ -680,7 +681,7 @@ export default function DtaaAdvisory() {
               </div>
             </div>
             <a
-              href={CONTACT_INFO.calendlyUrl}
+              href={buildCalendlyUrl('inline')}
               target="_blank"
               rel="noopener noreferrer"
               data-ga-event="book_consultation_click"
@@ -918,7 +919,7 @@ export default function DtaaAdvisory() {
               Not sure which of these you need, or your TRC is delayed? Book a Consultation and we will tell you what can be filed now.
             </p>
             <a
-              href={CONTACT_INFO.calendlyUrl}
+              href={buildCalendlyUrl('inline')}
               target="_blank"
               rel="noopener noreferrer"
               data-ga-event="book_consultation_click"
@@ -1015,7 +1016,7 @@ export default function DtaaAdvisory() {
             </table>
             <div className="px-6 py-5 border-t border-outline-variant/20 text-center text-secondary text-[15px]">
               Still not sure which service fits your situation?{' '}
-              <a href={CONTACT_INFO.calendlyUrl} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="font-bold text-primary underline-offset-4 hover:underline">Book a Consultation</a>
+              <a href={buildCalendlyUrl('final_cta')} target="_blank" rel="noopener noreferrer" data-ga-event="book_consultation_click" className="font-bold text-primary underline-offset-4 hover:underline">Book a Consultation</a>
             </div>
           </div>
         </motion.div>

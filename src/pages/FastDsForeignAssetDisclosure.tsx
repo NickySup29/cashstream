@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { Mail, Plus } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 
 const pageUrl =
@@ -31,7 +32,7 @@ function Eyebrow({ children, light = false }: { children: ReactNode; light?: boo
 function BookConsultButton({ invert = false }: { invert?: boolean }) {
   return (
     <a
-      href={CONTACT_INFO.calendlyUrl}
+      href={buildCalendlyUrl('inline')}
       target="_blank"
       rel="noopener noreferrer"
       data-ga-event="book_consultation_click"

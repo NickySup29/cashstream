@@ -5,6 +5,7 @@
 import { motion } from 'motion/react';
 import { Mail } from 'lucide-react';
 import { CONTACT_INFO } from '../../constants';
+import { buildCalendlyUrl } from '../../utils/calendly';
 
 const revealProps = {
   initial: { opacity: 0, y: 24 },
@@ -30,7 +31,7 @@ export default function InsightsCtaBand() {
           </p>
         </div>
         <a
-          href={CONTACT_INFO.calendlyUrl}
+          href={buildCalendlyUrl('insights_cta_band')}
           target="_blank"
           rel="noopener noreferrer"
           data-ga-event="book_consultation_click"

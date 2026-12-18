@@ -16,6 +16,7 @@ import {
 } from 'lucide-react';
 import { US, AU, SA, DE, AE } from 'country-flag-icons/react/3x2';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
 
@@ -52,7 +53,7 @@ function Eyebrow({ children, light = false }: { children: ReactNode; light?: boo
 function BookConsultationLink({ className }: { className: string }) {
   return (
     <a
-      href={CONTACT_INFO.calendlyUrl}
+      href={buildCalendlyUrl('inline')}
       target="_blank"
       rel="noopener noreferrer"
       data-ga-event="book_consultation_click"

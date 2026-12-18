@@ -69,7 +69,13 @@ function handleClick(event: MouseEvent) {
   if (isWhatsapp) trackEvent('whatsapp_click', params);
   if (isPhone) trackEvent('phone_click', params);
   if (isEmail) trackEvent('email_click', params);
-  if (marked) trackEvent(marked, params);
+  // Calendly links are plain https: URLs, never wa.me/tel:/mailto:, so this never fires
+  // alongside one of the three events above for the same click.
+  if (marked === 'book_consultation_click') {
+    trackEvent(marked, { ...params, destination: 'calendly' });
+  } else if (marked) {
+    trackEvent(marked, params);
+  }
 }
 
 // First-touch attribution: written once on the visitor's first visit, never overwritten.

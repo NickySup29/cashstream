@@ -3,6 +3,7 @@ import { useParams, Link, Navigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Mail, MessageCircle, Plus, Clock, Calendar, CheckCircle2, ArrowRight } from 'lucide-react';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 import { getBlogPost, getPostsByPillar } from '../content/blogs';
 import { getPillar, getPillarService } from '../content/insightsPillars';
@@ -40,7 +41,7 @@ function ConsultLinks({ invert = false }: { invert?: boolean }) {
   return (
     <div className="flex flex-wrap gap-4 justify-center">
       <a
-        href={CONTACT_INFO.calendlyUrl}
+        href={buildCalendlyUrl('hero')}
         target="_blank"
         rel="noopener noreferrer"
         data-ga-event="book_consultation_click"
@@ -88,7 +89,7 @@ function ToolCta({ href, toolName, slug }: { href: string; toolName: string; slu
         Send on WhatsApp
       </a>
       <a
-        href={CONTACT_INFO.calendlyUrl}
+        href={buildCalendlyUrl('inline')}
         target="_blank"
         rel="noopener noreferrer"
         data-ga-event="book_consultation_click"
@@ -837,7 +838,7 @@ export default function BlogPostDetail() {
                 Tell us what you are dealing with and we will tell you what it needs.
               </p>
               <a
-                href={CONTACT_INFO.calendlyUrl}
+                href={buildCalendlyUrl('inline')}
                 target="_blank"
                 rel="noopener noreferrer"
                 data-ga-event="book_consultation_click"
@@ -875,7 +876,7 @@ export default function BlogPostDetail() {
                 </p>
                 <div className="flex flex-wrap gap-4">
                   <a
-                    href={CONTACT_INFO.calendlyUrl}
+                    href={buildCalendlyUrl('final_cta')}
                     target="_blank"
                     rel="noopener noreferrer"
                     data-ga-event="book_consultation_click"

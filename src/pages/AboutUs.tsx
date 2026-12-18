@@ -2,6 +2,7 @@ import { useEffect, useRef, useState, type ReactNode, type CSSProperties } from 
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { CONTACT_INFO } from '../constants';
+import { buildCalendlyUrl } from '../utils/calendly';
 import SEO from '../components/SEO';
 import { whatsappUrlForPath } from '../utils/whatsapp';
 
@@ -53,7 +54,7 @@ function Eyebrow({ children }: { children: ReactNode }) {
 function BookConsultationLink({ className }: { className: string }) {
   return (
     <a
-      href={CONTACT_INFO.calendlyUrl}
+      href={buildCalendlyUrl('inline')}
       target="_blank"
       rel="noopener noreferrer"
       data-ga-event="book_consultation_click"
